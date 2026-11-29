@@ -10,17 +10,17 @@ AI 工具已经进了日常工作，但对多数用它的人来说是黑箱：�
 
 这个系列专门做这件事。每一项只研究一种技术，弄懂到能拿证据说清它能做什么、不能做什么，再把学到的用进真实项目。
 
-T 指 technology（技术）。有自己用户的产品另外放，见 [evanh.dev](https://evanh.dev)。
+编号：**T**（technology，技术）从 T1 到 T5，**T0** 就是这个总入口。**P**（project，项目）是我的产品项目，另外放，见 [evanh.dev](https://evanh.dev)（P7）。某一项用进了哪个产品，两个编号都写出来。
 
 ## 现在有哪些
 
-| 项目 | 要回答的问题 | 状态 | 去哪看 |
-|---|---|---|---|
-| **AgentOps & DevOps Engineering Lab** | 让一个 AI 智能体跑通一次很容易。要让很多个天天跑，怎么测试、审查、监控，出错怎么撤回？ | 在做 | [agentops-devops-lab-showcase](https://github.com/Zeeekrom/agentops-devops-lab-showcase) |
-| **AI Video Lab** | 编程智能体什么时候能做出一支人愿意签字的片子，哪里还离不开人？ | 在做 | [ai-video-showcase](https://github.com/Zeeekrom/ai-video-showcase) |
-| **AI 小实验室（AI Mini Lab）** | 每周都有新的 AI 工具和项目，亲手跑一遍，哪些真能用？ | 敬请期待 | 第一个条目跑完后开源 |
-| **AI 编程助手** | 它们怎么规划、怎么调工具、权限怎么管，什么时候能信？ | 敬请期待 | 还没公开 |
-| **AI 独立测试** | AI 写得快，也会错得很自信。换一组 AI 来测，会有什么不同？ | 敬请期待 | 还没公开 |
+| 编号 | 项目 | 要回答的问题 | 状态 | 用进了 | 去哪看 |
+|---|---|---|---|---|---|
+| **T1** | AI 小实验室（AI Mini Lab） | 每周都有新的 AI 工具和项目，亲手跑一遍，哪些真能用？ | 敬请期待 | 还没有 | 第一个条目跑完后开源 |
+| **T2** | AI 编程助手 | 它们怎么规划、怎么调工具、权限怎么管，什么时候能信？ | 敬请期待 | 还没有 | 还没公开 |
+| **T3** | AI 独立测试 | AI 写得快，也会错得很自信。换一组 AI 来测，会有什么不同？ | 敬请期待 | P9 | 还没公开 |
+| **T4** | AI Video Lab | 编程智能体什么时候能做出一支人愿意签字的片子，哪里还离不开人？ | 在做 | P1、P3、P5、P6、P9 | [ai-video-showcase](https://github.com/Zeeekrom/ai-video-showcase/blob/main/README.zh-CN.md) |
+| **T5** | AgentOps & DevOps Engineering Lab | 让一个 AI 智能体跑通一次很容易。要让很多个天天跑，怎么测试、审查、监控，出错怎么撤回？ | 在做 | P9 | [agentops-devops-lab-showcase](https://github.com/Zeeekrom/agentops-devops-lab-showcase/blob/main/README.zh-CN.md) |
 
 ## 每一项怎么做
 
@@ -33,11 +33,17 @@ T 指 technology（技术）。有自己用户的产品另外放，见 [evanh.de
 
 ## 已经用到真实项目里的
 
-- **AI 独立测试 → [Payment Reconciliation Engine](https://github.com/Zeeekrom/payment-reconciliation-engine)（支付对账）。** 独立测试查出人工审核环节的 2 个缺陷：结论没记下是谁批的，而且会被后来到的通知改回去。之后把规则写成规格和会失败的测试，由另一个 AI 会话来修，不许改测试；最后故意埋错，检验测试抓不抓得住。两处修复都已并进项目的主代码。
+| 技术 | 项目 | 做了什么 |
+|---|---|---|
+| **T3** | **P9** · [Payment Reconciliation Engine](https://github.com/Zeeekrom/payment-reconciliation-engine)（支付对账） | 独立测试查出人工审核环节的 2 个缺陷：结论没记下是谁批的，而且会被后来到的通知改回去。之后把规则写成规格和会失败的测试，由另一个 AI 会话来修，不许改测试；最后故意埋错，检验测试抓不抓得住。两处修复都已并进 P9 的主代码。 |
+| **T4** | **P1** · [Rivulet LocalOps](https://github.com/Zeeekrom/rivulet-localops)（议会服务请求） | [影片 3:43](https://zeeekrom.github.io/rivulet-localops/film/)，有旁白，跟着一条请求从头走到尾 |
+| **T4** | **P3** · [LifeOps Atlas](https://github.com/Zeeekrom/lifeops-atlas-showcase)（个人运营系统） | [影片 1:04](https://zeeekrom.github.io/lifeops-atlas-showcase/video/)，用真实界面做的产品片 |
+| **T4** | **P5** · [AgriSentry](https://github.com/Zeeekrom/agrisentry)（农场监测） | [影片 2:37](https://zeeekrom.github.io/agrisentry/film/)，有旁白的概念片 |
+| **T4** | **P6** · [Tasmania Student Notes](https://github.com/Zeeekrom/tasmania-student-notes-showcase)（塔州学生笔记） | 三期每周简报，1:13 到 2:07 |
+| **T4** | **P9** · [Payment Reconciliation Engine](https://github.com/Zeeekrom/payment-reconciliation-engine)（支付对账） | [影片 3:57](https://zeeekrom.github.io/payment-reconciliation-engine/film/)，用真实录屏讲的工程调查 |
+| **T5** | **P9** · [Payment Reconciliation Engine](https://github.com/Zeeekrom/payment-reconciliation-engine)（支付对账） | AI 智能体在 P9 的单独副本里做了三件活，都审过。一件（30 条离线单元测试）已并进 P9 的主代码，另外两件等人决定。 |
 
-- **AI Video Lab → 六支项目影片**，比如 [Rivulet LocalOps](https://zeeekrom.github.io/rivulet-localops/film/) 和 [AgriSentry](https://zeeekrom.github.io/agrisentry/film/)。完整清单在[它的仓库](https://github.com/Zeeekrom/ai-video-showcase/blob/main/README.zh-CN.md)里。
-
-这里只列核对过的。
+T4 还给两个没有 P 编号的已完成作品做过影片：[Little Red: Sequel](https://zeeekrom.github.io/little-red-sequel/film/) 和 [Cyber Finance City](https://zeeekrom.github.io/cyber-finance-city/film/)。这里只列核对过的。
 
 ## 联系、状态和条款
 
