@@ -10,7 +10,7 @@ AI 工具已经进了日常工作，但对多数用它的人来说是黑箱：�
 
 这个系列专门做这件事。每一项只研究一种技术，弄懂到能拿证据说清它能做什么、不能做什么，再把学到的用进真实项目。
 
-编号：**T**（technology，技术）从 T1 到 T5，**T0** 就是这个总入口。**P**（project，项目）是我的产品项目，另外放，见 [evanh.dev](https://evanh.dev)（P7）。某一项用进了哪个产品，两个编号都写出来。
+编号：**T**（technology，技术）从 T1 到 T5，**T0** 就是这个总入口。**P**（project，项目）是我的产品项目，另外放，总入口是 **P0** [p0-projects](https://github.com/Zeeekrom/p0-projects/blob/main/README.zh-CN.md)，也可以看 [evanh.dev](https://evanh.dev)（P7）。某一项用进了哪个产品，两个编号都写出来。
 
 ## 现在有哪些
 

@@ -10,7 +10,7 @@ AI tools are now part of everyday work, but to most people who use them they are
 
 This series is where that work is done. Each study takes one technology and tries to understand it well enough to say, with evidence, what it can and cannot do. What is learned then goes into real projects.
 
-The numbers: **T** (technology) studies run from T1 to T5, and **T0** is this front page. **P** (project) numbers are my product projects; they are kept separately, at [evanh.dev](https://evanh.dev) (P7). Where a study has been used in a product, both numbers are given.
+The numbers: **T** (technology) studies run from T1 to T5, and **T0** is this front page. **P** (project) numbers are my product projects; they are kept separately. Their front page is **P0**, [p0-projects](https://github.com/Zeeekrom/p0-projects); see also [evanh.dev](https://evanh.dev) (P7). Where a study has been used in a product, both numbers are given.
 
 ## The studies
 
