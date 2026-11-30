@@ -1,7 +1,5 @@
 # T0 · Technology Lab
 
-<!-- Last updated: Codex · 2026-11-30 23:32 +11:00 -->
-
 [![English](https://img.shields.io/badge/English-1B5E20?style=flat-square)](README.md) [![中文](https://img.shields.io/badge/%E4%B8%AD%E6%96%87-9e9e9e?style=flat-square)](README.zh-CN.md)
 
 **A series of technology studies: use it, take it apart, rebuild a small part, compare.** This repository is the front page. It says what the series is, what is in it now, and where to find each study.
@@ -18,37 +16,51 @@ The numbers: **T** (technology) studies run from T1 to T6, and **T0** is this fr
 
 | No. | Study | The question | State | Used in | Where to look |
 |---|---|---|---|---|---|
-| **T1** | AI Mini Lab | Which ideas from AI papers and open-source projects hold up when I try them? | Coming soon | None yet | Opens as an open-source repository once the first entry is finished |
-| **T2** | AI Coding Assistants | When can a coding agent work on its own, and when should someone step in? | Coming soon | None yet | No public repository yet |
-| **T3** | AI Verification & Evaluation | How can we verify what AI did and assess whether a team is ready to use it? | Tools planned | P9 (independent testing) | No public repository yet |
+| **T1** | AI Mini Lab | Take something good that others built, reproduce it at a small size: why does it work, and what is worth reusing? | Coming soon | None yet | Opens as an open-source repository once the first entry is finished |
+| **T2** | Building a Coding Agent | How are tools like Claude Code, Codex and OpenCode made underneath? | Coming soon | None yet | Not public yet |
+| **T3** | AI Verification & Evaluation Tools | When AI says the work is done and correct, why believe it? Is a team ready to use it? | Independent testing used; tools not built yet | P9 (independent testing) | Not public yet |
 | **T4** | AI Video Lab | When can a coding agent make a film that a person is willing to sign, and where is a person still needed? | In progress | P1, P3, P5, P6, P9 | [ai-video-showcase](https://github.com/Zeeekrom/ai-video-showcase) |
 | **T5** | AgentOps & DevOps Engineering Lab | Getting an AI agent to work once is easy. What does it take to run many of them every day: test them, review them, monitor them and undo what goes wrong? | In progress | P9 | [agentops-devops-lab-showcase](https://github.com/Zeeekrom/agentops-devops-lab-showcase) |
-| **T6** | Agent Performance Engineering | Which step makes a working agent slow, expensive or unreliable? | Coming soon | None yet | Project preview below |
+| **T6** | Agent Performance Engineering | Once an agent works, how do you tune it, and how do you prove it got better? | Coming soon | None yet | Not public yet |
 
-## What I plan to investigate
+## Four studies coming next
 
-If you've run into one of these problems, I'd like to hear what happened and what evidence would have helped you make a decision.
+These four are planned and not built yet; this is the idea behind each. If you have run into the same problem, I would like to hear where you got stuck.
 
-### T1 · AI Mini Lab
+### T1 · AI Mini Lab: rebuild good things at a small size
 
-AI papers and repositories are easy to bookmark. It takes a run of your own to find out which ideas transfer to your problem. I plan to pick a small question in art, interface design, games or maths, reproduce one result or try an open-source project, and adapt one part. Each experiment is intended to leave a runnable example, setup notes and a short account of where it held up. I'll publish the first completed example as open source.
+New papers, repositories and techniques appear every week. Saving them is easy; understanding one takes doing it. Each time I pick one, shrink it to a few days' work and reproduce the part that matters:
 
-### T2 · AI Coding Assistants
+- one result from an AI paper;
+- an open-source application, or a new feature in an official repository;
+- a published CI/CD pipeline or agent workflow;
+- interfaces, art, interaction, websites and small games made with AI.
 
-People choosing a coding agent need to know what it can handle on its own and when they'll need to step in. I plan to try existing agents, inspect planning, tool use and approvals, and rebuild a few of those features on Pi. The intended output is a small prototype and a side-by-side comparison with Claude Code and Codex on the same tasks, including completion, manual interventions and failures.
+**Purpose:** find out cheaply whether something is useful or only looks good, and pass the useful parts to other projects. Each entry leaves a working example and a one-page record, failures included.
 
-### T3 · AI Verification & Evaluation
+### T2 · Building a Coding Agent
 
-A team deciding whether to trust an AI workflow needs evidence that it behaves as intended and that someone can review what happened.
+I use coding agents every day, and they are still a black box to me. On an open-source base such as Pi, working from public documentation, open-source code and observed behaviour, I plan to rebuild the main features one at a time: the tool loop, context management, plan mode, approvals, sub-agents and editor integration. The goal is a small OpenCode of my own, compared with Claude Code and Codex on the same tasks.
 
-- **Technical verification.** I plan to test code or agent actions against a specification, then check traces and final state. For example, did the right record change after the required approval?
-- **Non-technical evaluation.** I plan to test whether a workflow is ready for a team to use. A rubric and supporting material can show who owns it, who reviews exceptions, and what evidence is missing before a rollout decision. A second use case is checking whether a report has evidence for its recommendations.
+**Purpose:** having built one, know how this kind of AI-native application is designed, when to trust it and how to control it.
 
-Planned outputs are prototype checks, review templates, and worked reports that show the evidence behind each finding. The previous independent testing work on P9 is listed below. [τ-bench](https://arxiv.org/abs/2406.12045) · [Canada’s Algorithmic Impact Assessment](https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/automated-decision-making/algorithmic-impact-assessment.html)
+### T3 · AI Verification & Evaluation Tools: shovels for the gold rush
 
-### T6 · Agent Performance Engineering
+Many people are building applications with AI. I want to build the tools that check them: AI used to verify what AI made, and ways to evaluate how people use it.
 
-A tool-using agent can work once and still be too slow, expensive or unreliable to run repeatedly. I plan to trace one workflow, keep the test cases fixed and compare changes to context, model routing or tool calls one at a time. The planned deliverables are a runnable benchmark, traces and a before-and-after report covering task success, latency and cost per successful task.
+- **Technical:** use specifications, tests, call records and the final state to check code and agent actions. For example, after approval, was only the intended record changed?
+- **Non-technical:** see whether a team is ready. Who is responsible, who reviews exceptions, and what evidence is still missing before going live?
+
+Every finding must point to evidence; where there is none, it says "cannot tell yet". The starting point is the independent testing on P9 below.
+
+### T6 · Agent Performance Engineering: tune it, and prove it got better
+
+After building an agent comes the AI engineer's job: making it good. Changing it is the easy part; showing that the change helped is harder.
+
+- **What to tune:** prompts, context, retrieval, tools, caching, model routing and fallback. Whether to fine-tune is decided last.
+- **How to prove it:** fix the tasks, tune on some and keep the rest for the final test; change one thing at a time, run before and after several times and compare on the same task; look at success rate, latency and cost. If success drops, it is not an improvement. Sample size and spread are always reported.
+
+T5 has already cut agents' opening context by 52% and 70%. T6 asks the next question: with that saved, is the work still as good?
 
 ## How a study works
 
