@@ -23,6 +23,19 @@ The numbers: **T** (technology) studies run from T1 to T6, and **T0** is this fr
 | **T5** | AgentOps & DevOps Engineering Lab | Getting an AI agent to work once is easy. What does it take to run many of them every day: test them, review them, monitor them and undo what goes wrong? | In progress | P9 | [agentops-devops-lab-showcase](https://github.com/Zeeekrom/agentops-devops-lab-showcase) |
 | **T6** | Agent Performance Engineering | Once an agent works, how do you tune it, and how do you prove it got better? | Coming soon | None yet | Not public yet |
 
+## Together: towards AI engineering
+
+Put together, these studies cover the main parts of an AI engineer's work. Some are in progress and some are only planned; the table above says which.
+
+| What it takes | Where |
+|---|---|
+| Building agents: tool loop, MCP, memory, multiple agents | **T2** (planned) |
+| Retrieval, multimodal input and how models work, tried at a small size | **T1** (planned) |
+| Evaluation and guardrails: what counts as correct, and was a limit crossed | **T3** (independent testing used; tools planned) |
+| Running in production: CI/CD, containers, monitoring, secrets | **T5** (in progress) |
+| Tuning: prompts, context, retrieval, caching, routing, and whether to fine-tune | **T6** (planned) |
+| Full-stack and product: front end, back end, databases, sign-in | **P series**, see [P0](https://github.com/Zeeekrom/p0-projects) |
+
 ## Four studies coming next
 
 These four are planned and not built yet; this is the idea behind each. If you have run into the same problem, I would like to hear where you got stuck.
