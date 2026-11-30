@@ -16,12 +16,12 @@ The numbers: **T** (technology) studies run from T1 to T6, and **T0** is this fr
 
 | No. | Study | The question | State | Used in | Where to look |
 |---|---|---|---|---|---|
-| **T1** | AI Mini Lab | Take something good that others built, reproduce it at a small size: why does it work, and what is worth reusing? | Coming soon | None yet | Opens as an open-source repository once the first entry is finished |
-| **T2** | Building a Coding Agent | How are tools like Claude Code, Codex and OpenCode made underneath? | Coming soon | None yet | Not public yet |
-| **T3** | AI Verification & Evaluation Tools | When AI says the work is done and correct, why believe it? Is a team ready to use it? | Independent testing used; tools not built yet | P9 (independent testing) | Not public yet |
+| **T1** | AI Mini Lab | Take something good that others built, reproduce it at a small size: why does it work, and what is worth reusing? | Coming soon | None yet | [ai-mini-lab](https://github.com/Zeeekrom/ai-mini-lab) (preview) |
+| **T2** | Building a Coding Agent | How are tools like Claude Code, Codex and OpenCode made underneath? | Coming soon | None yet | [coding-agents-showcase](https://github.com/Zeeekrom/coding-agents-showcase) (preview) |
+| **T3** | AI Verification & Evaluation Tools | When AI says the work is done and correct, why believe it? Is a team ready to use it? | Independent testing used; tools not built yet | P9 (independent testing) | [ai-verification-evaluation-showcase](https://github.com/Zeeekrom/ai-verification-evaluation-showcase) (preview) |
 | **T4** | AI Video Lab | When can a coding agent make a film that a person is willing to sign, and where is a person still needed? | In progress | P1, P3, P5, P6, P9 | [ai-video-showcase](https://github.com/Zeeekrom/ai-video-showcase) |
 | **T5** | AgentOps & DevOps Engineering Lab | Getting an AI agent to work once is easy. What does it take to run many of them every day: test them, review them, monitor them and undo what goes wrong? | In progress | P9 | [agentops-devops-lab-showcase](https://github.com/Zeeekrom/agentops-devops-lab-showcase) |
-| **T6** | Agent Performance Engineering | Once an agent works, how do you tune it, and how do you prove it got better? | Coming soon | None yet | Not public yet |
+| **T6** | Agent Performance Engineering | Once an agent works, how do you tune it, and how do you prove it got better? | Coming soon | None yet | [agent-performance-showcase](https://github.com/Zeeekrom/agent-performance-showcase) (preview) |
 
 ## Together: towards AI engineering
 

@@ -16,12 +16,12 @@ AI 工具已经进了日常工作，但对多数用它的人来说是黑箱：�
 
 | 编号 | 项目 | 要回答的问题 | 状态 | 用进了 | 去哪看 |
 |---|---|---|---|---|---|
-| **T1** | AI 小实验室（AI Mini Lab） | 别人做出来的好东西，缩小了自己复现一遍，它为什么好，哪些能拿来用？ | 敬请期待 | 还没有 | 第一个条目跑完后开源 |
-| **T2** | 自己搭一个编程智能体 | Claude Code、Codex、OpenCode 这类工具，底下是怎么做出来的？ | 敬请期待 | 还没有 | 还没公开 |
-| **T3** | AI 验证与评估工具 | AI 说做完了、做对了，凭什么信？一个团队准备好用它了吗？ | 独立测试用过，工具还没做 | P9（独立测试） | 还没公开 |
+| **T1** | AI 小实验室（AI Mini Lab） | 别人做出来的好东西，缩小了自己复现一遍，它为什么好，哪些能拿来用？ | 敬请期待 | 还没有 | [ai-mini-lab](https://github.com/Zeeekrom/ai-mini-lab/blob/main/README.zh-CN.md)（预告） |
+| **T2** | 自己搭一个编程智能体 | Claude Code、Codex、OpenCode 这类工具，底下是怎么做出来的？ | 敬请期待 | 还没有 | [coding-agents-showcase](https://github.com/Zeeekrom/coding-agents-showcase/blob/main/README.zh-CN.md)（预告） |
+| **T3** | AI 验证与评估工具 | AI 说做完了、做对了，凭什么信？一个团队准备好用它了吗？ | 独立测试用过，工具还没做 | P9（独立测试） | [ai-verification-evaluation-showcase](https://github.com/Zeeekrom/ai-verification-evaluation-showcase/blob/main/README.zh-CN.md)（预告） |
 | **T4** | AI Video Lab | 编程智能体什么时候能做出一支人愿意签字的片子，哪里还离不开人？ | 在做 | P1、P3、P5、P6、P9 | [ai-video-showcase](https://github.com/Zeeekrom/ai-video-showcase/blob/main/README.zh-CN.md) |
 | **T5** | AgentOps & DevOps Engineering Lab | 让一个 AI 智能体跑通一次很容易。要让很多个天天跑，怎么测试、审查、监控，出错怎么撤回？ | 在做 | P9 | [agentops-devops-lab-showcase](https://github.com/Zeeekrom/agentops-devops-lab-showcase/blob/main/README.zh-CN.md) |
-| **T6** | 智能体性能工程 | 智能体跑通以后怎么调优，又怎么证明它真的变好了？ | 敬请期待 | 还没有 | 还没公开 |
+| **T6** | 智能体性能工程 | 智能体跑通以后怎么调优，又怎么证明它真的变好了？ | 敬请期待 | 还没有 | [agent-performance-showcase](https://github.com/Zeeekrom/agent-performance-showcase/blob/main/README.zh-CN.md)（预告） |
 
 ## 合起来看：往 AI Engineer 走
 
