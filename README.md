@@ -17,16 +17,16 @@ The numbers: **T** (technology) studies run from **T1 to T7** (with specialised 
 | No. | Study | The question | State | Used in | Where to look |
 |---|---|---|---|---|---|
 | **T1** | AI Mini Lab | Take something good that others built, reproduce it at a small size: why does it work, and what is worth reusing? | Incubating (4 tracks spun out) | Feeds T1.1–T1.4 | [ai-mini-lab](https://github.com/Zeeekrom/ai-mini-lab) (preview) |
-| **T1.1** | AI Code Security Lab | What security flaws, hallucinated packages and budget risks appear in AI-written code? | Planned (sandbox prep) | P1, P7, P9, T3 (target) | [ai-code-security-showcase](https://github.com/Zeeekrom/ai-code-security-showcase) (draft) |
-| **T1.2** | P-Teardown | How can multi-agent systems be disassembled into clear unit cards and failure paths? | Early validation (P1/P9 indexed locally) | P1, P9, C1 (target) | [p-teardown-showcase](https://github.com/Zeeekrom/p-teardown-showcase) (draft) |
-| **T1.3** | AR Glasses AI Reverse | Can read-only BLE protocol analysis support a minimal custom display client safely? | Verified BLE layer; display next | — | [ar-glasses-ai-reverse-showcase](https://github.com/Zeeekrom/ar-glasses-ai-reverse-showcase) (draft) |
-| **T1.4** | Local Model Deployment | Which dense and MoE local models stay reliable within an 8 GB VRAM laptop budget? | Hardware & candidate baseline | T1.1, T1.2 | [local-model-deployment-showcase](https://github.com/Zeeekrom/local-model-deployment-showcase) (draft) |
-| **T2** | Building a Coding Agent | How are tools like Claude Code, Codex and OpenCode made underneath? | Planned | None yet | [coding-agents-showcase](https://github.com/Zeeekrom/coding-agents-showcase) (preview) |
-| **T3** | AI Verification & Evaluation Tools | When AI says the work is done and correct, why believe it? Is a team ready to use it? | P9 baseline verified; tools planned | P9 (`104/107 → 107/107` fault-injection) | [ai-verification-evaluation-showcase](https://github.com/Zeeekrom/ai-verification-evaluation-showcase) |
-| **T4** | AI Video Lab | When can a coding agent make a film that a person is willing to sign, and where is a person still needed? | In progress (+ video-to-notes probe) | P1, P3, P5, P6, P9 | [ai-video-showcase](https://github.com/Zeeekrom/ai-video-showcase) |
+| **T1.1** | AI Code Security Lab | How can we stop uniform AI code styles and scaffolds from enabling batch attacks, while enforcing Anti-Profiling? | Planned (sandbox prep) | P1, P7, P9, T3 (target) | [ai-code-security-showcase](https://github.com/Zeeekrom/ai-code-security-showcase) (draft) |
+| **T1.2** | P-Teardown | Rather than memorising syntax, how do we dissect cross-language modules by language traits, runtime boundaries and AI traps? | Early validation (P1/P9 indexed locally) | P1, P9, P5, C1 (target) | [p-teardown-showcase](https://github.com/Zeeekrom/p-teardown-showcase) (draft) |
+| **T1.3** | AR Glasses AI Reverse | How can mapping personal AR glasses Bluetooth protocols let me DIY new features and custom apps? | Verified BLE layer; display next | — | [ar-glasses-ai-reverse-showcase](https://github.com/Zeeekrom/ar-glasses-ai-reverse-showcase) (draft) |
+| **T1.4** | Local Model Deployment | Does running local LLMs on an 8 GB VRAM / 32 GB RAM laptop actually help real work and daily life, or is it just hardware flexing? | Hardware & candidate baseline | T1.1, T1.2 | [local-model-deployment-showcase](https://github.com/Zeeekrom/local-model-deployment-showcase) (draft) |
+| **T2** | Building a Coding Agent | How are tools like Claude Code, Codex, OpenCode, Pi and Hermes Agent built underneath? | Planned | None yet | [coding-agents-showcase](https://github.com/Zeeekrom/coding-agents-showcase) (preview) |
+| **T3** | AI Verification & Evaluation Tools | How do we verify AI/outsourced builds for non-technical buyers, help tech teams with GTM/analytics/launch, and audit anti-scraping/reverse/distillation defenses? | P9 baseline verified; tools planned | P9 (`104/107 → 107/107` fault-injection) | [ai-verification-evaluation-showcase](https://github.com/Zeeekrom/ai-verification-evaluation-showcase) |
+| **T4** | AI Video Lab | Where do code-rendered films succeed, and how far can AI extend into UI/UX, interaction and experience design efficiency? | In progress (+ video-to-notes & UI/UX probe) | P1, P3, P5, P6, P9 | [ai-video-showcase](https://github.com/Zeeekrom/ai-video-showcase) |
 | **T5** | AgentOps & DevOps Engineering Lab | Getting an AI agent to work once is easy. What does it take to run many of them every day? | In progress (108 unit tests) | P9 (plus P1/P5 workspace sync) | [agentops-devops-lab-showcase](https://github.com/Zeeekrom/agentops-devops-lab-showcase) |
 | **T6** | Agent Performance Engineering | Once an agent works, how do you tune it, and how do you prove it got better? | Planned | Follows up T5 context cuts | [agent-performance-showcase](https://github.com/Zeeekrom/agent-performance-showcase) (preview) |
-| **T7** | Personal Memory & Intelligence Loop | How can cross-session memory and scheduled triage surface updates without unapproved writes? | Local prototype verified (paused custom build) | P-series / C2 loop | [personal-memory-radar-showcase](https://github.com/Zeeekrom/personal-memory-radar-showcase) (draft) |
+| **T7** | Personal Memory & Intelligence Loop | How do personal memory, raw ideas, local files and external intelligence collide into a continuous output and radar-steering loop? | Memory core verified (bidirectional loop next) | P-series / C2 loop | [personal-memory-radar-showcase](https://github.com/Zeeekrom/personal-memory-radar-showcase) (draft) |
 
 ## Together: towards AI engineering
 
@@ -36,10 +36,10 @@ Put together, these studies cover the main parts of an AI engineer's work. Some 
 |---|---|
 | Building agents: tool loop, MCP, memory, multiple agents | **T2** (planned) · **T7** (memory & MCP prototype) |
 | Retrieval, local inference, reverse engineering & small reproductions | **T1** · **T1.2** · **T1.3** · **T1.4** |
-| Security, verification & guardrails: vulnerabilities, specs, team readiness | **T1.1** (planned) · **T3** (P9 verified; tools planned) |
+| Security, anti-profiling & detective auditing: uniform-code risks, anti-reverse/distillation/scraping, cross-audience verification | **T1.1** (planned) · **T3** (P9 verified; tools planned) |
 | Running in production: CI/CD, containers, monitoring, workspace sync, rollback | **T5** (in progress) |
 | Tuning: prompts, context, retrieval, caching, routing, whether to fine-tune | **T6** (planned) |
-| Product video communication & human sign-off | **T4** (in progress) |
+| Product video communication, UI/UX & interaction design exploration | **T4** (in progress) |
 | Full-stack and product: front end, back end, databases, sign-in | **P series**, see [P0](https://github.com/Zeeekrom/p0-projects) |
 
 ## Studies in preview & early validation
@@ -48,24 +48,25 @@ Several studies are at the planning or early-validation stage; this is the probl
 
 ### T1 · AI Mini Lab (and T1.1–T1.4 tracks)
 New papers, repositories and techniques appear every week. Saving them is easy; understanding one takes doing it. **T1** picks one item at a time and shrinks it to a few days' reproduction. Four focused tracks spun out from T1 into dedicated private labs:
-- **T1.1 · AI Code Security Lab:** isolated sandbox tests comparing first-pass AI code against security-guided passes across common CWE flaws, hallucinated dependencies and cost/prompt abuse.
-- **T1.2 · P-Teardown:** structured codebase compression and offline indexing to produce unit cards documenting control flow, every failure branch and human acceptance checks (local indexing & Q&A verified on P1 and P9).
-- **T1.3 · AR Glasses AI Reverse:** non-destructive, read-only BLE protocol mapping on personal AR glasses (broadcast & GATT layer verified; minimal text display next).
-- **T1.4 · Local Model Deployment:** reproducible inference benchmarks for dense and MoE models under an 8 GB VRAM / 32 GB RAM budget.
+- **T1.1 · AI Code Security Lab:** stops AI coding agents from producing overly uniform code styles and project architectures that invite scaled exploits, paired explicitly with `AntiProfiling` exposure/provenance checks and sandboxed dependency verification.
+- **T1.2 · P-Teardown:** dissects real multi-language modules (Python, TypeScript, C#, C++) by language traits, compile-time vs runtime boundaries, AI shortcuts and fallback branches rather than rote syntax study (local indexing & Q&A verified on P1 and P9).
+- **T1.3 · AR Glasses AI Reverse:** DIY exploration on personally owned everyday AR glasses to map Bluetooth protocols and add custom features/displays while keeping the hardware intact (broadcast & GATT layer verified; custom text display next).
+- **T1.4 · Local Model Deployment:** practical evaluation on an 8 GB VRAM / 32 GB RAM laptop against cloud APIs to answer whether local LLMs bring real daily productivity gains or mostly hardware flexing.
 
 ### T2 · Building a Coding Agent
-On an open-source base, rebuild the core parts of a coding agent feature by feature — tool loop, context management, plan mode, approvals, sub-agents and editor integration — then benchmark on identical tasks against commercial agents.
+Compares Claude Code, Codex, OpenCode, Pi and Hermes Agent, then rebuilds core agent components feature by feature on an open-source base (tool loop, context management, plan mode, approvals, sub-agents and editor integration) to benchmark on identical tasks.
 
 ### T3 · AI Verification & Evaluation Tools: shovels for the gold rush
-Many people are building applications with AI. T3 focuses on checking them:
-- **Technical:** use specifications, tests, call records and final state to verify code and agent actions.
-- **Non-technical:** check team readiness — ownership, exception review and evidence gaps before release.
+Acts as auditor and detective across three lines:
+- **For non-technical buyers & builders:** verify functionality, performance and stability of outsourced or AI-agent-built apps without reading source code.
+- **For technical teams:** AI-assisted evaluation and workflows for market research, data analytics and launch messaging.
+- **Adversarial defense auditing:** test resistance against reverse engineering, model/prompt distillation and automated scraping.
 
 ### T6 · Agent Performance Engineering: tune it, and prove it got better
 Change one variable at a time (routing, context budget, caching, parallel read-only tools) on a fixed task set, and report success rate, latency and cost together. If success drops, it is not an improvement.
 
 ### T7 · Personal Memory & Intelligence Loop
-Persistent cross-session memory, full-text history search and scheduled read-only triage across project states — keeping every write gated by explicit human approval.
+Links personal memory, raw everyday ideas, local knowledge and external intelligence into a compounding loop — colliding signals against projects and ideas to drive output, then feeding outcomes back into memory and steering what the radar watches next (with explicit human sign-off before editing any project repository).
 
 ## How a study works
 
@@ -82,7 +83,7 @@ Persistent cross-session memory, full-text history search and scheduled read-onl
 | **T4** | **P1** · [Rivulet LocalOps](https://github.com/Zeeekrom/rivulet-localops) | [Film, 3:43](https://zeeekrom.github.io/rivulet-localops/film/): a narrated walkthrough of one request |
 | **T4** | **P3** · [LifeOps Atlas](https://github.com/Zeeekrom/lifeops-atlas-showcase) | [Film, 1:04](https://zeeekrom.github.io/lifeops-atlas-showcase/video/): a product film on the real interface |
 | **T4** | **P5** · [AgriSentry](https://github.com/Zeeekrom/agrisentry) | [Film, 2:37](https://zeeekrom.github.io/agrisentry/film/): a narrated concept film |
-| **T4** | **P6** · [Tasmania Student Notes](https://github.com/Zeeekrom/tasmania-student-notes-showcase) | Three issues of a weekly news brief, 1:13 to 2:07 |
+| **T4** | **P6** · [Tasmania Student Notes](https://github.com/Zeeekrom/tasmania-student-notes-showcase) | Three issues of a weekly news brief, 1:13 to 2:07 ([TSN LinkedIn Page](https://www.linkedin.com/company/144045910/) · [Issue 1](https://tas-stu-notes-preview.azurewebsites.net/weekly-brief-1/) · [Issue 2](https://tas-stu-notes-preview.azurewebsites.net/weekly-brief-2/); Issue 3 on LinkedIn Page) |
 | **T4** | **P9** · [Payment Reconciliation Engine](https://github.com/Zeeekrom/payment-reconciliation-engine) | [Film, 3:57](https://zeeekrom.github.io/payment-reconciliation-engine/film/): an engineering investigation on real recordings |
 | **T5** | **P9** · [Payment Reconciliation Engine](https://github.com/Zeeekrom/payment-reconciliation-engine) | Agents did three reviewed jobs on a separate copy of P9; 30 offline unit tests merged into `main`, two jobs awaiting human decision. Workspace fast-forward sync & drift guard (108 unit tests) verified for P1, P5, P9. |
 

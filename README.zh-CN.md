@@ -17,16 +17,16 @@ AI 工具已经进了日常工作，但对多数用它的人来说是黑箱：�
 | 编号 | 项目 | 要回答的问题 | 状态 | 用进了 | 去哪看 |
 |---|---|---|---|---|---|
 | **T1** | AI 小实验室（AI Mini Lab） | 别人做出来的好东西，缩小了自己复现一遍，它为什么好，哪些能拿来用？ | 孵化中（已分出 4 个专项） | 孵化 T1.1–T1.4 | [ai-mini-lab](https://github.com/Zeeekrom/ai-mini-lab/blob/main/README.zh-CN.md)（预告） |
-| **T1.1** | AI 代码安全指纹与脆弱性 Lab | AI 生成的代码常带哪些安全漏洞、假包名依赖和额度失控风险？ | 已立项（沙盒筹备中） | 计划回流 P1/P7/P9 与 T3 | [ai-code-security-showcase](https://github.com/Zeeekrom/ai-code-security-showcase/blob/main/README.zh-CN.md)（草稿） |
-| **T1.2** | P-Teardown（系统反拆） | 如何把复杂多智能体系统拆成统一的模块功能卡与异常退路图？ | 早期实测（已跑通 P1/P9 本地索引） | 计划回流 P1/P9 与 C1 | [p-teardown-showcase](https://github.com/Zeeekrom/p-teardown-showcase/blob/main/README.zh-CN.md)（草稿） |
-| **T1.3** | AR 眼镜 AI 逆向 | 只读分析个人 AR 眼镜低功耗蓝牙协议，能否安全支撑最小自定义文本显示？ | BLE 层协议已核验，待验证显示 | — | [ar-glasses-ai-reverse-showcase](https://github.com/Zeeekrom/ar-glasses-ai-reverse-showcase/blob/main/README.zh-CN.md)（草稿） |
-| **T1.4** | 本地模型部署 | 在 8 GB 显存 + 32 GB 内存的笔记本预算内，哪些稠密与 MoE 本地模型够稳？ | 硬件摸底与候选基线完成 | 服务 T1.1、T1.2 | [local-model-deployment-showcase](https://github.com/Zeeekrom/local-model-deployment-showcase/blob/main/README.zh-CN.md)（草稿） |
-| **T2** | 自己搭一个编程智能体 | Claude Code、Codex、OpenCode 这类工具，底下是怎么做出来的？ | 已立项 | 还没有 | [coding-agents-showcase](https://github.com/Zeeekrom/coding-agents-showcase/blob/main/README.zh-CN.md)（预告） |
-| **T3** | AI 验证与评估工具 | AI 说做完了、做对了，凭什么信？一个团队准备好用它了吗？ | P9 基线已验证，工具待建 | P9（变异得分 `104/107 → 107/107`） | [ai-verification-evaluation-showcase](https://github.com/Zeeekrom/ai-verification-evaluation-showcase/blob/main/README.zh-CN.md) |
-| **T4** | AI Video Lab | 编程智能体什么时候能做出一支人愿意签字的片子，哪里还离不开人？ | 在做（新增视频转资料探索） | P1、P3、P5、P6、P9 | [ai-video-showcase](https://github.com/Zeeekrom/ai-video-showcase/blob/main/README.zh-CN.md) |
+| **T1.1** | AI 代码安全指纹与脆弱性 Lab | 如何防止 AI 生成代码风格与架构趋同被大规模利用，以及怎么防人物画像拼图（`AntiProfiling`）？ | 已立项（沙盒筹备中） | 计划回流 P1/P7/P9 与 T3 | [ai-code-security-showcase](https://github.com/Zeeekrom/ai-code-security-showcase/blob/main/README.zh-CN.md)（草稿） |
+| **T1.2** | P-Teardown（跨语言系统反拆） | 不靠死背语法，如何基于语言特性、运行时边界与 AI 惯性坑拆解多语言工程积木？ | 早期实测（已跑通 P1/P9 本地索引） | 计划回流 P1/P9/P5 与 C1 | [p-teardown-showcase](https://github.com/Zeeekrom/p-teardown-showcase/blob/main/README.zh-CN.md)（草稿） |
+| **T1.3** | AR 眼镜 AI 逆向 | 如何摸清日常 AR 眼镜的蓝牙协议，自己 DIY 新功能与自定义扩展？ | BLE 层协议已核验，待验证显示 | — | [ar-glasses-ai-reverse-showcase](https://github.com/Zeeekrom/ar-glasses-ai-reverse-showcase/blob/main/README.zh-CN.md)（草稿） |
+| **T1.4** | 本地模型部署 | 在 8 GB 显存 + 32 GB 内存消费级笔记本上部署本地模型，对实际生产生活到底有没有真帮助，还是只是折腾？ | 硬件摸底与候选基线完成 | 服务 T1.1、T1.2 | [local-model-deployment-showcase](https://github.com/Zeeekrom/local-model-deployment-showcase/blob/main/README.zh-CN.md)（草稿） |
+| **T2** | 自己搭一个编程智能体 | Claude Code、Codex、OpenCode、Pi、Hermes Agent 这类工具，底下是怎么做出来的？ | 已立项 | 还没有 | [coding-agents-showcase](https://github.com/Zeeekrom/coding-agents-showcase/blob/main/README.zh-CN.md)（预告） |
+| **T3** | AI 验证与评估工具 | 怎么帮非技术人验货 AI/外包产品、帮技术人做市场数据与宣发，以及核查反逆向/反蒸馏/反爬虫防线？ | P9 基线已验证，工具待建 | P9（变异得分 `104/107 → 107/107`） | [ai-verification-evaluation-showcase](https://github.com/Zeeekrom/ai-verification-evaluation-showcase/blob/main/README.zh-CN.md) |
+| **T4** | AI Video Lab | 编程智能体做视频能做到哪一步，延伸到 UI/UX 与交互设计时效率与可能性如何？ | 在做（新增视频转资料 + UI/UX 探索） | P1、P3、P5、P6、P9 | [ai-video-showcase](https://github.com/Zeeekrom/ai-video-showcase/blob/main/README.zh-CN.md) |
 | **T5** | AgentOps & DevOps Engineering Lab | 让一个 AI 智能体跑通一次很容易。要让很多个天天跑，怎么测试、审查、监控，出错怎么撤回？ | 在做（108 条单测通过） | P9（已接 P1/P5 副本同步） | [agentops-devops-lab-showcase](https://github.com/Zeeekrom/agentops-devops-lab-showcase/blob/main/README.zh-CN.md) |
 | **T6** | 智能体性能工程 | 智能体跑通以后怎么调优，又怎么证明它真的变好了？ | 已立项 | 承接 T5 上下文压缩实测 | [agent-performance-showcase](https://github.com/Zeeekrom/agent-performance-showcase/blob/main/README.zh-CN.md)（预告） |
-| **T7** | 个人记忆与情报闭环 | 如何用跨会话记忆与只读定时分诊串联项目动态，同时绝不越权自动修改？ | 本地原型验证通过（暂缓自研） | P 系列 / C2 雷达 | [personal-memory-radar-showcase](https://github.com/Zeeekrom/personal-memory-radar-showcase/blob/main/README.zh-CN.md)（草稿） |
+| **T7** | 个人记忆与情报闭环 | 个人记忆、零散 idea、本地资料与外部情报如何双向碰撞、循环产出并反向引导下一轮情报？ | 记忆底座已验证（待接双向循环） | P 系列 / C2 雷达 | [personal-memory-radar-showcase](https://github.com/Zeeekrom/personal-memory-radar-showcase/blob/main/README.zh-CN.md)（草稿） |
 
 ## 合起来看：往 AI Engineer 走
 
@@ -36,10 +36,10 @@ AI 工具已经进了日常工作，但对多数用它的人来说是黑箱：�
 |---|---|
 | 搭智能体：工具循环、MCP、记忆、多智能体 | **T2**（立项）· **T7**（记忆与 MCP 原型） |
 | 检索、本地推理、硬件逆向与小规模复现 | **T1** · **T1.2** · **T1.3** · **T1.4** |
-| 安全、评测和护栏：漏洞对照、规格验收、团队就绪度 | **T1.1**（立项）· **T3**（P9 已验证，工具立项） |
+| 安全、反画像、评测与对抗核查：防趋同、反逆向/反蒸馏/反爬虫、跨人群验货与市场支持 | **T1.1**（立项）· **T3**（P9 已验证，工具立项） |
 | 上线运维：CI/CD、容器、监控、副本同步、回滚 | **T5**（在做） |
 | 调优：提示词、上下文、检索、缓存、路由、要不要微调 | **T6**（立项） |
-| 产品视频表达与人工签收把关 | **T4**（在做） |
+| 产品视频表达、UI/UX 与交互设计探索 | **T4**（在做） |
 | 全栈和产品：前后端、数据库、认证 | **P 系列**，见 [P0](https://github.com/Zeeekrom/p0-projects/blob/main/README.zh-CN.md) |
 
 ## 立项预告与早期验证项目
@@ -48,23 +48,24 @@ AI 工具已经进了日常工作，但对多数用它的人来说是黑箱：�
 
 ### T1 · AI 小实验室（及 T1.1–T1.4 四个专项）
 每周都有新论文、新仓库、新玩法，收藏很容易，弄懂要自己做。**T1** 每次挑一个缩到几天内复现；目前已从中孵化出四个独立推进的专项：
-- **T1.1 · AI 代码安全指纹与脆弱性 Lab**：在隔离沙盒里对照“AI 第 1 轮直出”与“安全提示纠偏后”的代码，覆盖常见安全漏洞、幻觉依赖包与额度失控防线。
-- **T1.2 · P-Teardown**：通过结构化仓库压缩与离线索引，拆解复杂系统的模块角色、所有异常退路和人工验收边界（已在 P1、P9 本地跑通索引与问答）。
-- **T1.3 · AR 眼镜 AI 逆向**：在严守不刷固件、不拆机、不分发私有协议的前提下，做个人 AR 眼镜低功耗蓝牙的只读协议测绘（广播与 GATT 层已核验，下一步验证最小文本显示）。
-- **T1.4 · 本地模型部署**：在 8 GB 显存 + 32 GB 内存消费级笔记本预算下，建立稠密模型与 MoE 混合推理的稳定基线。
+- **T1.1 · AI 代码安全指纹与脆弱性 Lab**：研究如何防止 AI 编程智能体生成趋同的代码风格与项目架构被批量利用，并显式并入 `AntiProfiling`（反人物画像），配合隔离沙盒核查漏洞、幻觉依赖与额度失控防线。
+- **T1.2 · P-Teardown**：不靠死背语法，基于多门编程语言特性、运行时边界与 AI 惯性坑，把真实多语言系统拆解成可独立验收的积木卡片（已在 P1、P9 本地跑通索引与问答）。
+- **T1.3 · AR 眼镜 AI 逆向**：以给个人日常 AR 眼镜 DIY 加新功能为目标，在保住设备不变砖、不拆机的底线下做蓝牙协议映射与自定义客户端开发（BLE 层已核验，下一步验证文本显示）。
+- **T1.4 · 本地模型部署**：在 8 GB 显存 + 32 GB 内存消费级笔记本上，用日常真实任务对比云端 API，检验本地模型对实际生产生活到底有没有真帮助，还是只是硬件折腾。
 
 ### T2 · 自己搭一个编程智能体
-在开源底座上逐一重建编程智能体的核心部件（工具循环、上下文管理、计划模式、执行审批、子智能体与编辑器接入），并在同一组固定任务上与商业工具对照。
+对比 Claude Code、Codex、OpenCode、Pi、Hermes Agent 等对象，并在开源底座上逐一重建编程智能体的核心部件（工具循环、上下文管理、计划模式、执行审批、子智能体与编辑器接入），在同一组固定任务上对照评测。
 
 ### T3 · AI 验证与评估工具：给淘金的人做铲子
-- **技术侧**：用规格、测试、调用记录和最终状态，核对代码与智能体操作边界。
-- **非技术侧**：评估团队是否准备好上线——责任归属、例外复核机制与缺失证据。
+- **给没有技术背景的人验货**：用自动化技术评估工具评估外部开发或 AI Agent 做出来的软件的性能、功能与稳定性。
+- **给有技术背景的人补商业短板**：用 AI 辅助与评估工具帮助技术团队做市场分析、数据分析与对外宣发。
+- **审核员与侦探式对抗检查**：检查产品和内容面对**反逆向、反蒸馏、反爬虫**时的防护有效性。
 
 ### T6 · 智能体性能工程：调优，并证明真的变好了
 固定任务集，每轮只改一个变量（模型路由、上下文预算、缓存、只读工具并行），同时报告成功率、延迟和成本；成功率下降即判为无效改动。
 
 ### T7 · 个人记忆与情报闭环
-实现跨会话记忆沉淀、全文历史检索和定时只读情报分诊，但所有项目回写必须经过人工明确批准。
+把个人记忆、个人日常 idea、本地积累的资料库和外部情报串联起来互相碰撞，形成不断循环产出的闭环，同时根据手头卡点反向引导下一轮情报方向（直接修改项目仓库须经人工确认）。
 
 ## 每一项怎么做
 
@@ -81,7 +82,7 @@ AI 工具已经进了日常工作，但对多数用它的人来说是黑箱：�
 | **T4** | **P1** · [Rivulet LocalOps](https://github.com/Zeeekrom/rivulet-localops/blob/main/README.zh-CN.md)（议会服务请求） | [影片 3:43](https://zeeekrom.github.io/rivulet-localops/film/)，有旁白，跟着一条请求从头走到尾 |
 | **T4** | **P3** · [LifeOps Atlas](https://github.com/Zeeekrom/lifeops-atlas-showcase/blob/main/README.zh-CN.md)（个人运营系统） | [影片 1:04](https://zeeekrom.github.io/lifeops-atlas-showcase/video/)，用真实界面做的产品片 |
 | **T4** | **P5** · [AgriSentry](https://github.com/Zeeekrom/agrisentry/blob/main/README.zh-CN.md)（农场监测） | [影片 2:37](https://zeeekrom.github.io/agrisentry/film/)，有旁白的概念片 |
-| **T4** | **P6** · [Tasmania Student Notes](https://github.com/Zeeekrom/tasmania-student-notes-showcase/blob/main/README.zh-CN.md)（塔州学生笔记） | 三期每周简报，1:13 到 2:07 |
+| **T4** | **P6** · [Tasmania Student Notes](https://github.com/Zeeekrom/tasmania-student-notes-showcase/blob/main/README.zh-CN.md)（塔州学生笔记） | 三期每周简报，1:13 到 2:07（[TSN 领英主页](https://www.linkedin.com/company/144045910/) · [第 1 期](https://tas-stu-notes-preview.azurewebsites.net/weekly-brief-1/) · [第 2 期](https://tas-stu-notes-preview.azurewebsites.net/weekly-brief-2/)，第 3 期见领英主页） |
 | **T4** | **P9** · [Payment Reconciliation Engine](https://github.com/Zeeekrom/payment-reconciliation-engine/blob/main/README.zh-CN.md)（支付对账） | [影片 3:57](https://zeeekrom.github.io/payment-reconciliation-engine/film/)，用真实录屏讲的工程调查 |
 | **T5** | **P9** · [Payment Reconciliation Engine](https://github.com/Zeeekrom/payment-reconciliation-engine/blob/main/README.zh-CN.md)（支付对账） | AI 智能体在 P9 单独副本里做了三件活，都审过；30 条离线单元测试已并进主代码，另两件等人定。已为 P1、P5、P9 接通副本快进同步与依赖漂移核对（108 条单测通过）。 |
 
