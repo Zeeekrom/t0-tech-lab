@@ -1,0 +1,239 @@
+{
+  "series": "T",
+  "frontPage": "https://github.com/Zeeekrom/t0-tech-lab",
+  "items": [
+    {
+      "id": "ai-mini-lab",
+      "code": "T1",
+      "title": "AI Mini Lab",
+      "zhTitle": "AI 小实验室",
+      "line": "Take something good that others built and reproduce it small: why does it work, and what is worth reusing?",
+      "zhLine": "别人做出来的好东西，缩小了自己复现一遍，它为什么好，哪些能拿来用？",
+      "applied": "Candidate shortlist curated; four specialised research tracks (T1.1–T1.4) spun out while the first standalone entry is prepared.",
+      "zhApplied": "已完成候选筛选，并孵化出 T1.1–T1.4 四个专项；首个独立复现条目准备中。",
+      "projects": [],
+      "stage": "Incubating",
+      "zhStage": "孵化中",
+      "repo": {
+        "link": "https://github.com/Zeeekrom/ai-mini-lab",
+        "alt": "One large piece of work, and the one part of it being rebuilt small",
+        "zhAlt": "一件大的作品，和其中要缩小重做的那一块",
+        "line": "The plan: pick one good thing, shrink it to a few days' work, reproduce the part that matters.",
+        "zhLine": "计划：每次挑一个好东西，缩到几天能做完，复现最关键的那一块。"
+      }
+    },
+    {
+      "id": "ai-code-security",
+      "code": "T1.1",
+      "title": "AI Code Security Lab",
+      "zhTitle": "AI 代码安全指纹 Lab",
+      "line": "What security flaws, hallucinated packages and budget risks appear in AI-written code?",
+      "zhLine": "AI 生成的代码常带哪些安全漏洞、假包名依赖和额度失控风险？",
+      "applied": "Planned. Private research specification and sandbox design completed; first benchmark run pending.",
+      "zhApplied": "已立项。私有研究规格与沙盒设计完成，待跑首轮基准对照。",
+      "projects": [],
+      "stage": "Coming soon",
+      "zhStage": "敬请期待",
+      "repo": {
+        "link": "https://github.com/Zeeekrom/ai-code-security-showcase",
+        "alt": "Sandboxed security comparison between first-pass AI code and hardened rounds",
+        "zhAlt": "隔离沙盒里 AI 直出代码与安全纠偏后的漏洞对照",
+        "line": "The plan: compare first-pass AI code with hardened passes across vulnerabilities, slopsquatting and abuse limits.",
+        "zhLine": "计划：在沙盒中对比直出代码与安全纠偏后的漏洞、幻觉依赖与额度风险。"
+      }
+    },
+    {
+      "id": "p-teardown",
+      "code": "T1.2",
+      "title": "P-Teardown",
+      "zhTitle": "P-Teardown 系统反拆",
+      "line": "How can multi-agent systems be disassembled into clear unit cards and failure paths?",
+      "zhLine": "如何把复杂多智能体系统拆成统一的模块功能卡与异常退路图？",
+      "applied": "Local offline compression and indexing validated on P1 and P9 (~18–35s index); first unit teardown cards pending.",
+      "zhApplied": "已在 P1、P9 本地跑通全离线压缩与索引（约 18–35 秒），待拆首批卡片。",
+      "projects": [
+        "rivulet-localops",
+        "payment-agent-lab"
+      ],
+      "stage": "Early validation",
+      "zhStage": "早期实测",
+      "repo": {
+        "link": "https://github.com/Zeeekrom/p-teardown-showcase",
+        "alt": "Disassembling a system module into inputs, normal flow, error branches and human checks",
+        "zhAlt": "把系统模块拆解为输入输出、正常流、异常退路和人工验收边界",
+        "line": "Local indexing verified; turning working systems into reusable unit cards and teaching cases.",
+        "zhLine": "本地索引工具链已验证，正在把真实系统拆解成模块卡片与教学案例。"
+      }
+    },
+    {
+      "id": "ar-glasses-ai-reverse",
+      "code": "T1.3",
+      "title": "AR Glasses AI Reverse",
+      "zhTitle": "AR 眼镜 AI 逆向",
+      "line": "Can read-only BLE protocol analysis support a minimal custom display client safely?",
+      "zhLine": "只读分析个人 AR 眼镜低功耗蓝牙协议，能否安全支撑最小自定义文本显示？",
+      "applied": "BLE advertising scan and read-only GATT enumeration verified on personal hardware; minimal text display next.",
+      "zhApplied": "已完成个人设备 BLE 广播扫描与只读 GATT 枚举，下一步验证最小文本显示。",
+      "projects": [],
+      "stage": "Early validation",
+      "zhStage": "早期实测",
+      "repo": {
+        "link": "https://github.com/Zeeekrom/ar-glasses-ai-reverse-showcase",
+        "alt": "Read-only BLE protocol mapping without flashing firmware or hardware teardown",
+        "zhAlt": "不刷固件、不拆机的只读低功耗蓝牙协议测绘",
+        "line": "Non-destructive BLE layer verified; custom text-notification client next.",
+        "zhLine": "BLE 层协议已只读核验，下一步验证最小可恢复文本推送。"
+      }
+    },
+    {
+      "id": "local-model-deployment",
+      "code": "T1.4",
+      "title": "Local Model Deployment",
+      "zhTitle": "本地模型部署",
+      "line": "Which dense and MoE local models stay reliable within an 8 GB VRAM laptop budget?",
+      "zhLine": "在 8 GB 显存笔记本预算内，哪些稠密与 MoE 本地模型够稳？",
+      "applied": "Hardware ceiling profiling and candidate matrix completed; repeatable tool-calling and speed benchmarks queued.",
+      "zhApplied": "已完成硬件摸底与候选档位梳理，固定测试集的吞吐与工具调用实测待跑。",
+      "projects": [],
+      "stage": "Coming soon",
+      "zhStage": "敬请期待",
+      "repo": {
+        "link": "https://github.com/Zeeekrom/local-model-deployment-showcase",
+        "alt": "Dense vs offloaded MoE local inference inside an 8 GB VRAM budget",
+        "zhAlt": "8 GB 显存预算内的纯显存稠密模型与 MoE 卸载对照",
+        "line": "The plan: benchmark dense and MoE models locally for privacy-sensitive and offline tasks.",
+        "zhLine": "计划：实测 8 GB 显存下稠密与 MoE 模型在离线隐私场景的稳定度与速度。"
+      }
+    },
+    {
+      "id": "coding-assistants",
+      "code": "T2",
+      "title": "Building a Coding Agent",
+      "zhTitle": "自己搭一个编程智能体",
+      "line": "How are tools like Claude Code, Codex and OpenCode made underneath?",
+      "zhLine": "Claude Code、Codex、OpenCode 这类工具，底下是怎么做出来的？",
+      "applied": "Initial tool survey and 6-step rebuild roadmap drafted; feature-by-feature rebuild and benchmarks not started yet.",
+      "zhApplied": "已完成前期调研与六步重建路线；逐模块重建与同题对照尚未开始。",
+      "projects": [],
+      "stage": "Coming soon",
+      "zhStage": "敬请期待",
+      "repo": {
+        "link": "https://github.com/Zeeekrom/coding-agents-showcase",
+        "alt": "Six features to rebuild, stacked on an open-source base",
+        "zhAlt": "要重做的六块功能，叠在一个开源底座上",
+        "line": "The plan: rebuild the main features feature by feature, from tool loop to sub-agents.",
+        "zhLine": "计划：在开源底座上一块一块重做主要功能，从工具循环到子智能体。"
+      }
+    },
+    {
+      "id": "independent-testing",
+      "code": "T3",
+      "title": "AI Verification & Evaluation Tools",
+      "zhTitle": "AI 验证与评估工具",
+      "line": "When AI says the work is done and correct, why believe it? Is a team ready to use it?",
+      "zhLine": "AI 说做完了、做对了，凭什么信？一个团队准备好用它了吗？",
+      "applied": "Verified on P9: isolated testing found 2 review-step defects and raised fault-injection check coverage from 104/107 to 107/107; standalone tools planned.",
+      "zhApplied": "P9 已验证：隔离测试查出 2 个审核环节缺陷，变异得分 104/107 升至 107/107；独立工具计划中。",
+      "projects": [
+        "payment-agent-lab"
+      ],
+      "stage": "Baseline verified",
+      "zhStage": "基线已验证",
+      "repo": {
+        "link": "https://github.com/Zeeekrom/ai-verification-evaluation-showcase",
+        "alt": "Technical and non-technical checks, both resting on evidence, ending in supported or cannot tell yet",
+        "zhAlt": "技术和非技术两种检查，都落在证据上，结论是“有证据”或“还不能确定”",
+        "line": "P9 baseline proved (107/107 fault-injection checks); building reusable checks for code, agent runs and team readiness.",
+        "zhLine": "P9 独立验收基线已验证（变异得分 107/107）；计划打造可复用的验证与评估工具。"
+      }
+    },
+    {
+      "id": "ai-video",
+      "code": "T4",
+      "title": "AI Video Lab",
+      "zhTitle": "AI 视频实验室",
+      "line": "When can a coding agent make a film a person is willing to sign?",
+      "zhLine": "编程智能体什么时候能做出一支人愿意签字的片子？",
+      "applied": "Six project films (P1, P3, P5, P9, plus two earlier works) and three P6 weekly briefs, plus a local video-to-notes prototype.",
+      "zhApplied": "P1、P3、P5、P9 及两部早期作品的影片，P6 三期每周简报，以及本地视频转资料原型。",
+      "projects": [
+        "rivulet-localops",
+        "lifeops-atlas",
+        "agrisentry",
+        "tasmania-student-notes",
+        "payment-agent-lab"
+      ],
+      "stage": "In progress",
+      "zhStage": "在做",
+      "repo": {
+        "link": "https://github.com/Zeeekrom/ai-video-showcase",
+        "alt": "Frames from four of the films",
+        "zhAlt": "四支影片的画面",
+        "line": "Forty open tools surveyed, nine pieces made, what failed along the way, and a reverse video-to-notes probe.",
+        "zhLine": "调研四十个开放工具，做完九件作品，记录失败教训并探索视频转笔记反向管线。"
+      }
+    },
+    {
+      "id": "agentops-devops",
+      "code": "T5",
+      "title": "AgentOps & DevOps Lab",
+      "zhTitle": "AgentOps 与 DevOps 实验室",
+      "line": "Getting one agent to work is easy. What does it take to run many, every day?",
+      "zhLine": "让一个智能体跑通很容易。要让很多个天天跑，还差什么？",
+      "applied": "Three reviewed jobs on P9 (30 unit tests merged), automated workspace sync with drift guard and 108 passing unit tests.",
+      "zhApplied": "在 P9 做了三件活并已审过（30 条单测并入主代码），并接通副本快进同步与依赖漂移核对（108 条单测通过）。",
+      "projects": [
+        "payment-agent-lab"
+      ],
+      "stage": "In progress",
+      "zhStage": "在做",
+      "repo": {
+        "link": "https://github.com/Zeeekrom/agentops-devops-lab-showcase",
+        "alt": "Nine pipeline stages: four working, four in part, one planned",
+        "zhAlt": "流水线的九段：四段能用，四段做了一部分，一段还没开始",
+        "line": "Nine-stage AgentOps pipeline: 108 unit tests, isolated review, automated workspace sync and rollback drills.",
+        "zhLine": "九段式 AgentOps 流水线：108 条单测、隔离互审、工作区自动同步与回滚演练。"
+      }
+    },
+    {
+      "id": "agent-performance",
+      "code": "T6",
+      "title": "Agent Performance Engineering",
+      "zhTitle": "智能体性能工程",
+      "line": "Once an agent works, how do you tune it, and how do you prove it got better?",
+      "zhLine": "智能体跑通以后怎么调优，又怎么证明它真的变好了？",
+      "applied": "Nothing yet. Fixed tasks, one change at a time across routing, context caching and parallel tools; accuracy loss disqualifies.",
+      "zhApplied": "还没有实测。任务固定，每次只调路由、上下文缓存或工具并行中的一处；成功率掉了就不算变好。",
+      "projects": [],
+      "stage": "Coming soon",
+      "zhStage": "敬请期待",
+      "repo": {
+        "link": "https://github.com/Zeeekrom/agent-performance-showcase",
+        "alt": "One setting changed, the same tasks before and after, compared on success, latency and cost",
+        "zhAlt": "只改一处设置，同一组任务前后对比，看成功率、延迟和花费",
+        "line": "The plan: tune prompts, context, caching and routing, then prove that it got better.",
+        "zhLine": "计划：调提示词、上下文、缓存和路由，再证明真的变好了。"
+      }
+    },
+    {
+      "id": "personal-memory-radar",
+      "code": "T7",
+      "title": "Personal Memory & Intelligence Loop",
+      "zhTitle": "个人记忆与情报闭环",
+      "line": "How can cross-session memory and scheduled triage surface updates without unapproved writes?",
+      "zhLine": "如何用跨会话记忆与定时只读分诊串联项目动态，同时绝不越权自动修改？",
+      "applied": "Local sandbox loop verified: persistent memory, SQLite FTS search, scheduled cron, 15 MCP tools and web/desktop control panel.",
+      "zhApplied": "隔离原型已验证跑通：跨会话记忆、SQLite 全文检索、定时调度、15 个 MCP 工具及本地控制台。",
+      "projects": [],
+      "stage": "Early validation",
+      "zhStage": "早期实测",
+      "repo": {
+        "link": "https://github.com/Zeeekrom/personal-memory-radar-showcase",
+        "alt": "Cross-session memory, scheduled read-only triage and human-approved updates",
+        "zhAlt": "跨会话记忆、定时只读分诊与人审闸门",
+        "line": "Sandbox loop verified; cross-project read-only triage integration queued next.",
+        "zhLine": "沙盒闭环已验证跑通，下一步接入跨项目只读情报分诊。"
+      }
+    }
+  ]
+}

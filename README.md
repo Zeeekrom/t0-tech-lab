@@ -10,70 +10,62 @@ AI tools are now part of everyday work, but to most people who use them they are
 
 This series is where that work is done. Each study takes one technology and tries to understand it well enough to say, with evidence, what it can and cannot do. What is learned then goes into real projects.
 
-The numbers: **T** (technology) studies run from T1 to T6, and **T0** is this front page. **P** (project) numbers are my product projects; they are kept separately. Their front page is **P0**, [p0-projects](https://github.com/Zeeekrom/p0-projects); see also [evanh.dev](https://evanh.dev) (P7). Where a study has been used in a product, both numbers are given.
+The numbers: **T** (technology) studies run from **T1 to T7** (with specialised sub-labs **T1.1–T1.4** incubated under T1), and **T0** is this front page. **P** (project) numbers are my product projects; their front page is **P0**, [p0-projects](https://github.com/Zeeekrom/p0-projects). **C** (thinking & radar) studies live in **C0**, [c0-beyond-code](https://github.com/Zeeekrom/c0-beyond-code). See also [evanh.dev](https://evanh.dev). Where a study has been used in a product, both numbers are given.
 
 ## The studies
 
 | No. | Study | The question | State | Used in | Where to look |
 |---|---|---|---|---|---|
-| **T1** | AI Mini Lab | Take something good that others built, reproduce it at a small size: why does it work, and what is worth reusing? | Coming soon | None yet | [ai-mini-lab](https://github.com/Zeeekrom/ai-mini-lab) (preview) |
-| **T2** | Building a Coding Agent | How are tools like Claude Code, Codex and OpenCode made underneath? | Coming soon | None yet | [coding-agents-showcase](https://github.com/Zeeekrom/coding-agents-showcase) (preview) |
-| **T3** | AI Verification & Evaluation Tools | When AI says the work is done and correct, why believe it? Is a team ready to use it? | Independent testing used; tools not built yet | P9 (independent testing) | [ai-verification-evaluation-showcase](https://github.com/Zeeekrom/ai-verification-evaluation-showcase) (preview) |
-| **T4** | AI Video Lab | When can a coding agent make a film that a person is willing to sign, and where is a person still needed? | In progress | P1, P3, P5, P6, P9 | [ai-video-showcase](https://github.com/Zeeekrom/ai-video-showcase) |
-| **T5** | AgentOps & DevOps Engineering Lab | Getting an AI agent to work once is easy. What does it take to run many of them every day: test them, review them, monitor them and undo what goes wrong? | In progress | P9 | [agentops-devops-lab-showcase](https://github.com/Zeeekrom/agentops-devops-lab-showcase) |
-| **T6** | Agent Performance Engineering | Once an agent works, how do you tune it, and how do you prove it got better? | Coming soon | None yet | [agent-performance-showcase](https://github.com/Zeeekrom/agent-performance-showcase) (preview) |
+| **T1** | AI Mini Lab | Take something good that others built, reproduce it at a small size: why does it work, and what is worth reusing? | Incubating (4 tracks spun out) | Feeds T1.1–T1.4 | [ai-mini-lab](https://github.com/Zeeekrom/ai-mini-lab) (preview) |
+| **T1.1** | AI Code Security Lab | What security flaws, hallucinated packages and budget risks appear in AI-written code? | Planned (sandbox prep) | P1, P7, P9, T3 (target) | [ai-code-security-showcase](https://github.com/Zeeekrom/ai-code-security-showcase) (draft) |
+| **T1.2** | P-Teardown | How can multi-agent systems be disassembled into clear unit cards and failure paths? | Early validation (P1/P9 indexed locally) | P1, P9, C1 (target) | [p-teardown-showcase](https://github.com/Zeeekrom/p-teardown-showcase) (draft) |
+| **T1.3** | AR Glasses AI Reverse | Can read-only BLE protocol analysis support a minimal custom display client safely? | Verified BLE layer; display next | — | [ar-glasses-ai-reverse-showcase](https://github.com/Zeeekrom/ar-glasses-ai-reverse-showcase) (draft) |
+| **T1.4** | Local Model Deployment | Which dense and MoE local models stay reliable within an 8 GB VRAM laptop budget? | Hardware & candidate baseline | T1.1, T1.2 | [local-model-deployment-showcase](https://github.com/Zeeekrom/local-model-deployment-showcase) (draft) |
+| **T2** | Building a Coding Agent | How are tools like Claude Code, Codex and OpenCode made underneath? | Planned | None yet | [coding-agents-showcase](https://github.com/Zeeekrom/coding-agents-showcase) (preview) |
+| **T3** | AI Verification & Evaluation Tools | When AI says the work is done and correct, why believe it? Is a team ready to use it? | P9 baseline verified; tools planned | P9 (`104/107 → 107/107` fault-injection) | [ai-verification-evaluation-showcase](https://github.com/Zeeekrom/ai-verification-evaluation-showcase) |
+| **T4** | AI Video Lab | When can a coding agent make a film that a person is willing to sign, and where is a person still needed? | In progress (+ video-to-notes probe) | P1, P3, P5, P6, P9 | [ai-video-showcase](https://github.com/Zeeekrom/ai-video-showcase) |
+| **T5** | AgentOps & DevOps Engineering Lab | Getting an AI agent to work once is easy. What does it take to run many of them every day? | In progress (108 unit tests) | P9 (plus P1/P5 workspace sync) | [agentops-devops-lab-showcase](https://github.com/Zeeekrom/agentops-devops-lab-showcase) |
+| **T6** | Agent Performance Engineering | Once an agent works, how do you tune it, and how do you prove it got better? | Planned | Follows up T5 context cuts | [agent-performance-showcase](https://github.com/Zeeekrom/agent-performance-showcase) (preview) |
+| **T7** | Personal Memory & Intelligence Loop | How can cross-session memory and scheduled triage surface updates without unapproved writes? | Local prototype verified (paused custom build) | P-series / C2 loop | [personal-memory-radar-showcase](https://github.com/Zeeekrom/personal-memory-radar-showcase) (draft) |
 
 ## Together: towards AI engineering
 
-Put together, these studies cover the main parts of an AI engineer's work. Some are in progress and some are only planned; the table above says which.
+Put together, these studies cover the main parts of an AI engineer's work. Some are in progress with verified benchmarks and some are planned previews; the table above states which.
 
 | What it takes | Where |
 |---|---|
-| Building agents: tool loop, MCP, memory, multiple agents | **T2** (planned) |
-| Retrieval, multimodal input and how models work, tried at a small size | **T1** (planned) |
-| Evaluation and guardrails: what counts as correct, and was a limit crossed | **T3** (independent testing used; tools planned) |
-| Running in production: CI/CD, containers, monitoring, secrets | **T5** (in progress) |
-| Tuning: prompts, context, retrieval, caching, routing, and whether to fine-tune | **T6** (planned) |
+| Building agents: tool loop, MCP, memory, multiple agents | **T2** (planned) · **T7** (memory & MCP prototype) |
+| Retrieval, local inference, reverse engineering & small reproductions | **T1** · **T1.2** · **T1.3** · **T1.4** |
+| Security, verification & guardrails: vulnerabilities, specs, team readiness | **T1.1** (planned) · **T3** (P9 verified; tools planned) |
+| Running in production: CI/CD, containers, monitoring, workspace sync, rollback | **T5** (in progress) |
+| Tuning: prompts, context, retrieval, caching, routing, whether to fine-tune | **T6** (planned) |
+| Product video communication & human sign-off | **T4** (in progress) |
 | Full-stack and product: front end, back end, databases, sign-in | **P series**, see [P0](https://github.com/Zeeekrom/p0-projects) |
 
-## Four studies coming next
+## Studies in preview & early validation
 
-These four are planned and not built yet; this is the idea behind each. If you have run into the same problem, I would like to hear where you got stuck.
+Several studies are at the planning or early-validation stage; this is the problem each one addresses, without publishing internal tool picks, prompts or implementation recipes.
 
-### T1 · AI Mini Lab: rebuild good things at a small size
-
-New papers, repositories and techniques appear every week. Saving them is easy; understanding one takes doing it. Each time I pick one, shrink it to a few days' work and reproduce the part that matters:
-
-- one result from an AI paper;
-- an open-source application, or a new feature in an official repository;
-- a published CI/CD pipeline or agent workflow;
-- interfaces, art, interaction, websites and small games made with AI.
-
-**Purpose:** find out cheaply whether something is useful or only looks good, and pass the useful parts to other projects. Each entry leaves a working example and a one-page record, failures included.
+### T1 · AI Mini Lab (and T1.1–T1.4 tracks)
+New papers, repositories and techniques appear every week. Saving them is easy; understanding one takes doing it. **T1** picks one item at a time and shrinks it to a few days' reproduction. Four focused tracks spun out from T1 into dedicated private labs:
+- **T1.1 · AI Code Security Lab:** isolated sandbox tests comparing first-pass AI code against security-guided passes across common CWE flaws, hallucinated dependencies and cost/prompt abuse.
+- **T1.2 · P-Teardown:** structured codebase compression and offline indexing to produce unit cards documenting control flow, every failure branch and human acceptance checks (local indexing & Q&A verified on P1 and P9).
+- **T1.3 · AR Glasses AI Reverse:** non-destructive, read-only BLE protocol mapping on personal AR glasses (broadcast & GATT layer verified; minimal text display next).
+- **T1.4 · Local Model Deployment:** reproducible inference benchmarks for dense and MoE models under an 8 GB VRAM / 32 GB RAM budget.
 
 ### T2 · Building a Coding Agent
-
-I use coding agents every day, and they are still a black box to me. On an open-source base such as Pi, working from public documentation, open-source code and observed behaviour, I plan to rebuild the main features one at a time: the tool loop, context management, plan mode, approvals, sub-agents and editor integration. The goal is a small OpenCode of my own, compared with Claude Code and Codex on the same tasks.
-
-**Purpose:** having built one, know how this kind of AI-native application is designed, when to trust it and how to control it.
+On an open-source base, rebuild the core parts of a coding agent feature by feature — tool loop, context management, plan mode, approvals, sub-agents and editor integration — then benchmark on identical tasks against commercial agents.
 
 ### T3 · AI Verification & Evaluation Tools: shovels for the gold rush
-
-Many people are building applications with AI. I want to build the tools that check them: AI used to verify what AI made, and ways to evaluate how people use it.
-
-- **Technical:** use specifications, tests, call records and the final state to check code and agent actions. For example, after approval, was only the intended record changed?
-- **Non-technical:** see whether a team is ready. Who is responsible, who reviews exceptions, and what evidence is still missing before going live?
-
-Every finding must point to evidence; where there is none, it says "cannot tell yet". The starting point is the independent testing on P9 below.
+Many people are building applications with AI. T3 focuses on checking them:
+- **Technical:** use specifications, tests, call records and final state to verify code and agent actions.
+- **Non-technical:** check team readiness — ownership, exception review and evidence gaps before release.
 
 ### T6 · Agent Performance Engineering: tune it, and prove it got better
+Change one variable at a time (routing, context budget, caching, parallel read-only tools) on a fixed task set, and report success rate, latency and cost together. If success drops, it is not an improvement.
 
-After building an agent comes the AI engineer's job: making it good. Changing it is the easy part; showing that the change helped is harder.
-
-- **What to tune:** prompts, context, retrieval, tools, caching, model routing and fallback. Whether to fine-tune is decided last.
-- **How to prove it:** fix the tasks, tune on some and keep the rest for the final test; change one thing at a time, run before and after several times and compare on the same task; look at success rate, latency and cost. If success drops, it is not an improvement. Sample size and spread are always reported.
-
-T5 has already cut agents' opening context by 52% and 70%. T6 asks the next question: with that saved, is the work still as good?
+### T7 · Personal Memory & Intelligence Loop
+Persistent cross-session memory, full-text history search and scheduled read-only triage across project states — keeping every write gated by explicit human approval.
 
 ## How a study works
 
@@ -82,26 +74,24 @@ T5 has already cut agents' opening context by 52% and 70%. T6 asks the next ques
 3. **Rebuild.** Make a small version of the part that matters.
 4. **Compare.** Put the two side by side and write down the result, including what failed.
 
-The output is measurements, records and small working parts. Not every study has reached all four steps; each one's own page says how far it has got. Experiments are kept small, and a study may stop once its question is answered.
-
 ## Already used in real projects
 
 | Study | Project | What was done |
 |---|---|---|
-| **T3** | **P9** · [Payment Reconciliation Engine](https://github.com/Zeeekrom/payment-reconciliation-engine) | An independent test round found two defects in the human-review step: a decision did not record who had made it, and a later notification could overwrite it. The rules were then written down as a specification with failing tests, a different agent session made the fix without being allowed to change those tests, and faults were planted on purpose to check that the tests catch them. Both fixes are in P9's main code. |
+| **T3** | **P9** · [Payment Reconciliation Engine](https://github.com/Zeeekrom/payment-reconciliation-engine) | An independent test round found two defects in the human-review step (missing reviewer attribution and silent overwrite by a later notification). Written into specification v1.2 with failing tests, fixed by an isolated session without edit access to tests, and checked via fault-injection testing (`104/107 → 107/107`). |
 | **T4** | **P1** · [Rivulet LocalOps](https://github.com/Zeeekrom/rivulet-localops) | [Film, 3:43](https://zeeekrom.github.io/rivulet-localops/film/): a narrated walkthrough of one request |
 | **T4** | **P3** · [LifeOps Atlas](https://github.com/Zeeekrom/lifeops-atlas-showcase) | [Film, 1:04](https://zeeekrom.github.io/lifeops-atlas-showcase/video/): a product film on the real interface |
 | **T4** | **P5** · [AgriSentry](https://github.com/Zeeekrom/agrisentry) | [Film, 2:37](https://zeeekrom.github.io/agrisentry/film/): a narrated concept film |
 | **T4** | **P6** · [Tasmania Student Notes](https://github.com/Zeeekrom/tasmania-student-notes-showcase) | Three issues of a weekly news brief, 1:13 to 2:07 |
 | **T4** | **P9** · [Payment Reconciliation Engine](https://github.com/Zeeekrom/payment-reconciliation-engine) | [Film, 3:57](https://zeeekrom.github.io/payment-reconciliation-engine/film/): an engineering investigation on real recordings |
-| **T5** | **P9** · [Payment Reconciliation Engine](https://github.com/Zeeekrom/payment-reconciliation-engine) | Agents did three jobs on a separate copy of P9, and each was reviewed. One, a set of 30 offline unit tests, is in P9's main code; the other two are waiting for a person's decision. |
+| **T5** | **P9** · [Payment Reconciliation Engine](https://github.com/Zeeekrom/payment-reconciliation-engine) | Agents did three reviewed jobs on a separate copy of P9; 30 offline unit tests merged into `main`, two jobs awaiting human decision. Workspace fast-forward sync & drift guard (108 unit tests) verified for P1, P5, P9. |
 
-T4 also made films for two finished projects that have no P number, [Little Red: Sequel](https://zeeekrom.github.io/little-red-sequel/film/) and [Cyber Finance City](https://zeeekrom.github.io/cyber-finance-city/film/). Only uses that have been checked are listed here.
+T4 also made films for two finished projects without a P number: [Little Red: Sequel](https://zeeekrom.github.io/little-red-sequel/film/) and [Cyber Finance City](https://zeeekrom.github.io/cyber-finance-city/film/). Only checked uses are listed here.
 
 ## Contact, status and terms
 
 Questions, or a live tour on a call: [message me on LinkedIn](https://www.linkedin.com/in/evan-h-165976301/) or email [yuxianghuang2026@gmail.com](mailto:yuxianghuang2026@gmail.com).
 
-In active development; last updated 30 November 2026. These are independent personal studies, not affiliated with or endorsed by any vendor. Each study's repository has its own licence and terms.
+In active development; last updated 6 December 2026. These are independent personal studies, not affiliated with or endorsed by any vendor. Each study's repository has its own licence and terms.
 
 © 2026 T0 Technology Lab. All rights reserved; see [LICENSE](LICENSE). Without written permission, nothing in this repository may be copied, republished or adapted. It may not be scraped, bulk-downloaded or used to train or evaluate AI models. Sharing links is welcome. The terms were drafted with AI assistance and have not been reviewed by a lawyer.
