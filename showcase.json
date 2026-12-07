@@ -9,17 +9,17 @@
       "zhTitle": "AI 小实验室",
       "line": "Take something good that others built and reproduce it small: why does it work, and what is worth reusing?",
       "zhLine": "别人做出来的好东西，缩小了自己复现一遍，它为什么好，哪些能拿来用？",
-      "applied": "Candidate shortlist curated; four specialised research tracks (T1.1–T1.4) spun out while the first standalone entry is prepared.",
-      "zhApplied": "已完成候选筛选，并孵化出 T1.1–T1.4 四个专项；首个独立复现条目准备中。",
+      "applied": "Entry 01 published (clean-room Byte-level BPE + EN/ZH benchmark, 7 tests passing, $0 CPU: 30.3% unregexed merge pollution, 29.5% o200k_base ZH token savings, 5.9%–62.9% naive truncation corruption, informing P3/P6/P9) alongside four incubated tracks (T1.1–T1.4).",
+      "zhApplied": "已发布第 1 个条目（干净室复现 Byte-level BPE 与中英双语实测，7 项单测全过、$0 纯 CPU：实证无正则 30.3% 污染、o200k_base 省 29.5% 中文 token、暴力切片 5.9%–62.9% UTF-8 乱码，供 P3/P6/P9 参考），并孵化出 T1.1–T1.4 四个专项。",
       "projects": [],
-      "stage": "Incubating",
-      "zhStage": "孵化中",
+      "stage": "Entry 01 published",
+      "zhStage": "第 1 条已完成",
       "repo": {
         "link": "https://github.com/Zeeekrom/ai-mini-lab",
         "alt": "One large piece of work, and the one part of it being rebuilt small",
         "zhAlt": "一件大的作品，和其中要缩小重做的那一块",
-        "line": "The plan: pick one good thing, shrink it to a few days' work, reproduce the part that matters.",
-        "zhLine": "计划：每次挑一个好东西，缩到几天能做完，复现最关键的那一块。"
+        "line": "Entry 01 completed: clean-room Byte-level BPE & EN/ZH cost benchmark ($0 CPU, 7 tests passing), plus four spun-out labs.",
+        "zhLine": "第 1 个条目已完成：干净室复现 Byte-level BPE 与中英 Token 实测（7 项单测全过），并分出 4 个专项。"
       }
     },
     {
@@ -29,17 +29,17 @@
       "zhTitle": "AI 代码安全指纹 Lab",
       "line": "How can we stop uniform AI code styles and scaffolds from enabling batch attacks, while enforcing Anti-Profiling?",
       "zhLine": "如何防止 AI 生成代码风格与架构趋同被大规模利用，以及怎么防人物画像拼图（AntiProfiling）？",
-      "applied": "Planned. Private research specification (including merged AntiProfiling defenses) and sandbox design completed; first run pending.",
-      "zhApplied": "已立项。私有研究规格（含并入的 AntiProfiling 防线）与沙盒设计完成，待跑首轮对照。",
+      "applied": "Round 1 offline Docker sandbox complete (qwen2.5-coder:7b across 9 tasks, 54 samples, 42 Python runs): AST similarity -54.1%, static CWE and Anti-Profiling exposures -75.0%, while ~33% flaw leakage and cross-ecosystem dependency confusion prove deterministic gates mandatory.",
+      "zhApplied": "已完成首轮 Docker 离线只读沙盒对照（qwen2.5-coder:7b 9 类任务 54 样本 42 容器实跑）：AST 相似度降 54.1%、静态 CWE 与反画像暴露均降 75.0%，同时证实仅靠提示词仍漏约 33% 漏洞及跨生态依赖混入，需静态门禁兜底。",
       "projects": [],
-      "stage": "Coming soon",
-      "zhStage": "敬请期待",
+      "stage": "Round 1 complete",
+      "zhStage": "首轮沙盒完成",
       "repo": {
         "link": "https://github.com/Zeeekrom/ai-code-security-showcase",
         "alt": "Comparing uniform AI-generated code architectures alongside Anti-Profiling defenses in a sandbox",
         "zhAlt": "隔离沙盒里对照趋同 AI 代码架构与 AntiProfiling 反画像防线",
-        "line": "The plan: prevent uniform AI code architectures from creating scaled attack surfaces, paired with Anti-Profiling checks.",
-        "zhLine": "计划：防止 AI 代码风格与架构趋同被批量利用，并整合反人物画像（AntiProfiling）防线。"
+        "line": "Round 1 7B Docker sandbox complete: -54.1% AST similarity and -75.0% static findings, showing why deterministic gates remain essential.",
+        "zhLine": "首轮 7B 模型 Docker 沙盒对照已完成：AST 相似度降 54.1%、静态告警降 75.0%，验证必须靠确定性门禁兜底。"
       }
     },
     {
@@ -112,17 +112,17 @@
       "zhTitle": "自己搭一个编程智能体",
       "line": "How are tools like Claude Code, Codex, OpenCode, Pi and Hermes Agent built underneath?",
       "zhLine": "Claude Code、Codex、OpenCode、Pi、Hermes Agent 这类工具，底下是怎么做出来的？",
-      "applied": "Initial tool survey and 6-step rebuild roadmap drafted; feature-by-feature rebuild and benchmarks not started yet.",
-      "zhApplied": "已完成前期调研与六步重建路线；逐模块重建与同题对照尚未开始。",
+      "applied": "Stage 1 four-mechanism teardown across Pi, OpenCode, Hermes Agent, Codex and Claude Code completed; Stage 2 Module 01 (approval gate, /plan-mode, loop breaker on Pi v1.8.0 SDK) passed 5/5 tests and blocked 2 .env/path probes in A/B harness (live multi-model run next).",
+      "zhApplied": "已完成五大代理（Pi/OpenCode/Hermes/Codex/Claude Code）四维机制拆解，并在 Pi v1.8.0 SDK 重建模块 01（执行前审批与 Plan/循环护栏），通过 5/5 单测并在 3 任务 A/B 探针中护住 .env（待真实大模型对照）。",
       "projects": [],
-      "stage": "Coming soon",
-      "zhStage": "敬请期待",
+      "stage": "Module 01 verified",
+      "zhStage": "模块 01 已验证",
       "repo": {
         "link": "https://github.com/Zeeekrom/coding-agents-showcase",
-        "alt": "Six features to rebuild, stacked on an open-source base",
-        "zhAlt": "要重做的六块功能，叠在一个开源底座上",
-        "line": "The plan: rebuild the main features feature by feature, from tool loop to sub-agents.",
-        "zhLine": "计划：在开源底座上一块一块重做主要功能，从工具循环到子智能体。"
+        "alt": "Four-axis teardown of five agents and Module 01 approval gate verified on Pi SDK",
+        "zhAlt": "五大编程代理四维机制拆解与 Pi SDK 模块 01 护栏验证",
+        "line": "5-agent teardown complete and Module 01 (approval gate + loop guard) verified on Pi v1.8.0 SDK; Docker multi-model benchmark next.",
+        "zhLine": "已完成五大代理四维拆解，Pi SDK 模块 01 通过 5/5 集成测试与 .env 防护探针，下一步跑多模型实测。"
       }
     },
     {
@@ -132,19 +132,19 @@
       "zhTitle": "AI 验证与评估工具",
       "line": "How do we verify AI/outsourced builds for non-technical buyers, help tech teams with GTM/analytics/launch, and audit anti-scraping/reverse/distillation defenses?",
       "zhLine": "怎么帮非技术人验货 AI/外包产品、帮技术人做市场数据与宣发，以及核查反逆向/反蒸馏/反爬虫防线？",
-      "applied": "Verified on P9: isolated testing found 2 review-step defects and raised fault-injection check coverage from 104/107 to 107/107; expanding into cross-audience evaluation & detective auditing tools.",
-      "zhApplied": "P9 已验证：隔离测试查出 2 个审核环节缺陷，变异得分 104/107 升至 107/107；正在扩展跨人群评估与对抗审查工具。",
+      "applied": "P9 baseline verified (104/107 to 107/107 fault-injection coverage) plus Track 1 delivery_audit prototype (4/4 self-tests) live trial on P9 (CONDITIONAL: 103 tests passed in 21.56s, 83 test functions audited with 0 fake tests, 4 endpoints probed, 5 warnings surfaced).",
+      "zhApplied": "P9 基线已验证（变异得分 104/107 升至 107/107），主线 ① 非技术验货原型 delivery_audit（4/4 自测）亦在 P9 实测出 CONDITIONAL 报告（103 条测试 21.56 秒全过、83 个测试函数 0 假测试、压测 4 个端点并抓出 5 项待完善项）。",
       "projects": [
         "payment-agent-lab"
       ],
-      "stage": "Baseline verified",
-      "zhStage": "基线已验证",
+      "stage": "Track 1 prototype verified",
+      "zhStage": "验货原型已跑通",
       "repo": {
         "link": "https://github.com/Zeeekrom/ai-verification-evaluation-showcase",
         "alt": "Auditor and detective toolkit: app verification for non-technical buyers, GTM/analytics support for devs, and anti-extraction checks",
         "zhAlt": "审核员与侦探工具箱：面向非技术人的验货、面向技术人的市场宣发支持，以及反逆向/反蒸馏/反爬虫检查",
-        "line": "P9 baseline proved (107/107 fault-injection checks); building verification tools for non-tech buyers, GTM analytics for devs, and anti-reverse/distillation/scraping checks.",
-        "zhLine": "P9 基线已验证；正在建设跨非技术验货、技术团队市场数据支持，以及反逆向/反蒸馏/反爬虫审计工具。"
+        "line": "P9 baseline (107/107 checks) and Track 1 delivery_audit prototype (103 tests audited) proved; Tracks 2 and 3 in design.",
+        "zhLine": "P9 基线与主线 ① 非技术验货原型（103 项测试复核）均已跑通；主线 ② 与 ③ 设计中。"
       }
     },
     {
@@ -180,8 +180,8 @@
       "zhTitle": "AgentOps 与 DevOps 实验室",
       "line": "Getting one agent to work is easy. What does it take to run many, every day?",
       "zhLine": "让一个智能体跑通很容易。要让很多个天天跑，还差什么？",
-      "applied": "Three reviewed jobs on P9 (30 unit tests merged), automated workspace sync with drift guard and 108 passing unit tests.",
-      "zhApplied": "在 P9 做了三件活并已审过（30 条单测并入主代码），并接通副本快进同步与依赖漂移核对（108 条单测通过）。",
+      "applied": "Three reviewed jobs on P9 (30 unit tests merged), fast-forward sync with drift guard (108 unit tests), read-only v1 Context Graph (419 nodes / 428 edges, -33% exploration calls & 9/9 historical task fidelity), 3 weekly patrol rounds (19/20), and 5-min demo.",
+      "zhApplied": "在 P9 完成三件活并合并 30 条单测，接通副本快进同步与漂移核对（108 条单测），上线只读上下文图谱 v1（419 节点/428 边，本地探索降 33%、9/9 历史任务还原），连续 3 轮每周巡检 19/20 通过并发布 5 分钟演示。",
       "projects": [
         "payment-agent-lab"
       ],
@@ -191,8 +191,8 @@
         "link": "https://github.com/Zeeekrom/agentops-devops-lab-showcase",
         "alt": "Nine pipeline stages: four working, four in part, one planned",
         "zhAlt": "流水线的九段：四段能用，四段做了一部分，一段还没开始",
-        "line": "Nine-stage AgentOps pipeline: 108 unit tests, isolated review, automated workspace sync and rollback drills.",
-        "zhLine": "九段式 AgentOps 流水线：108 条单测、隔离互审、工作区自动同步与回滚演练。"
+        "line": "Nine-stage AgentOps pipeline: 108 unit tests, v1 context graph A/B test (-33% local calls), 3 weekly patrols and 5-min demo.",
+        "zhLine": "九段式 AgentOps 流水线：108 条单测、上下文图谱 v1 实测（本地探索降 33%）、3 轮巡检与 5 分钟演示。"
       }
     },
     {
@@ -202,17 +202,17 @@
       "zhTitle": "智能体性能工程",
       "line": "Once an agent works, how do you tune it, and how do you prove it got better?",
       "zhLine": "智能体跑通以后怎么调优，又怎么证明它真的变好了？",
-      "applied": "Nothing yet. Fixed tasks, one change at a time across routing, context caching and parallel tools; accuracy loss disqualifies.",
-      "zhApplied": "还没有实测。任务固定，每次只调路由、上下文缓存或工具并行中的一处；成功率掉了就不算变好。",
+      "applied": "Zero benchmark runs yet; Round 1 workflow (payment-reconciliation-engine copilot loop), Inspect AI evaluation harness and 3 isolated single-variable trials locked in.",
+      "zhApplied": "尚未运行实测（0 次）；首轮复用 payment-reconciliation-engine 运维 Copilot 流程、Inspect AI 评测底座与三项单变量对照方案已定稿。",
       "projects": [],
-      "stage": "Coming soon",
-      "zhStage": "敬请期待",
+      "stage": "Spec locked (0 runs)",
+      "zhStage": "方案已定（0 实测）",
       "repo": {
         "link": "https://github.com/Zeeekrom/agent-performance-showcase",
         "alt": "One setting changed, the same tasks before and after, compared on success, latency and cost",
         "zhAlt": "只改一处设置，同一组任务前后对比，看成功率、延迟和花费",
-        "line": "The plan: tune prompts, context, caching and routing, then prove that it got better.",
-        "zhLine": "计划：调提示词、上下文、缓存和路由，再证明真的变好了。"
+        "line": "Round 1 workflow and Inspect AI harness selected (0 runs yet): isolating context pruning, routing and parallel tool calls.",
+        "zhLine": "首轮靶场与 Inspect AI 评测方案已定（0 实测）：将逐一隔离测试上下文裁剪、小模型路由与工具并行。"
       }
     },
     {
