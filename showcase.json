@@ -72,8 +72,8 @@
       "zhTitle": "AR 眼镜 AI 逆向",
       "line": "How can mapping personal AR glasses Bluetooth protocols let me DIY new features and custom apps?",
       "zhLine": "如何摸清日常 AR 眼镜的蓝牙协议，自己 DIY 新功能与自定义扩展？",
-      "applied": "BLE advertising scan and GATT enumeration verified on personal glasses.",
-      "zhApplied": "已完成个人眼镜 BLE 广播扫描与只读 GATT 枚举。",
+      "applied": "BLE advertising scan and GATT enumeration verified on personal glasses; building custom display/feature client next.",
+      "zhApplied": "已完成个人眼镜 BLE 广播扫描与只读 GATT 枚举，下一步实测自定义文本与新功能客户端。",
       "projects": [],
       "stage": "Early validation",
       "zhStage": "早期实测",
@@ -101,8 +101,8 @@
         "link": "https://github.com/Zeeekrom/local-model-deployment-showcase",
         "alt": "Evaluating whether local models deliver real daily utility vs cloud APIs on an 8 GB VRAM laptop",
         "zhAlt": "实测 8 GB 显存笔记本跑本地模型对比云端 API 到底有没有实用价值",
-        "line": "Hardware ceiling profiling and candidate matrix completed.",
-        "zhLine": "已完成硬件摸底与候选档位梳理。"
+        "line": "The plan: test whether local models truly help daily workflows vs cloud APIs or are just novelty.",
+        "zhLine": "计划：拿真实工作和生活任务对比云端 API，检验本地部署到底有没有实用价值。"
       }
     },
     {
@@ -125,8 +125,8 @@
       "zhTitle": "自己搭一个编程智能体",
       "line": "How are tools like Claude Code, Codex, OpenCode, Pi and Hermes Agent built underneath?",
       "zhLine": "Claude Code、Codex、OpenCode、Pi、Hermes Agent 这类工具，底下是怎么做出来的？",
-      "applied": "Stage 1 four-mechanism teardown across Pi, OpenCode, Hermes Agent, Codex and Claude Code completed; Stage 2 Module 01 (approval gate, /plan-mode, loop breaker on the Pi SDK) passed 5/5 tests and blocked 2 .env/path probes in A/B harness.",
-      "zhApplied": "已完成五大代理（Pi/OpenCode/Hermes/Codex/Claude Code）四维机制拆解，并在 Pi SDK 重建模块 01（执行前审批与 Plan/循环护栏），通过 5/5 单测并在 3 任务 A/B 探针中护住 .env。",
+      "applied": "Stage 1 four-mechanism teardown across Pi, OpenCode, Hermes Agent, Codex and Claude Code completed; Stage 2 Module 01 (approval gate, /plan-mode, loop breaker on the Pi SDK) passed 5/5 tests and blocked 2 .env/path probes in A/B harness (live multi-model run next).",
+      "zhApplied": "已完成五大代理（Pi/OpenCode/Hermes/Codex/Claude Code）四维机制拆解，并在 Pi SDK 重建模块 01（执行前审批与 Plan/循环护栏），通过 5/5 单测并在 3 任务 A/B 探针中护住 .env（待真实大模型对照）。",
       "projects": [],
       "stage": "Module 01 verified",
       "zhStage": "模块 01 已验证",
@@ -134,8 +134,8 @@
         "link": "https://github.com/Zeeekrom/coding-agents-showcase",
         "alt": "Four-axis teardown of five agents and Module 01 approval gate verified on Pi SDK",
         "zhAlt": "五大编程代理四维机制拆解与 Pi SDK 模块 01 护栏验证",
-        "line": "5-agent teardown complete and Module 01 (approval gate + loop guard) verified on the Pi SDK.",
-        "zhLine": "已完成五大代理四维拆解，Pi SDK 模块 01 通过 5/5 集成测试与 .env 防护探针。"
+        "line": "5-agent teardown complete and Module 01 (approval gate + loop guard) verified on the Pi SDK; multi-model benchmark next.",
+        "zhLine": "已完成五大代理四维拆解，Pi SDK 模块 01 通过 5/5 集成测试与 .env 防护探针，下一步跑多模型实测。"
       }
     },
     {

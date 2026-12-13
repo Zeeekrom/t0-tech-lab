@@ -17,12 +17,12 @@ AI 工具已经进了日常工作，但对多数用它的人来说是黑箱：�
 | 编号 | 项目 | 要回答的问题 | 状态 | 用进了 | 去哪看 |
 |---|---|---|---|---|---|
 | **T1** | AI 小实验室（AI Mini Lab） | 别人做出来的好东西，缩小了自己复现一遍，它为什么好，哪些能拿来用？ | 在做（已发第 1 条，并分出 5 个专项） | P3、P6、P9（第 1 条实测参考）+ 孵化 T1.1–T1.5 | [ai-mini-lab](https://github.com/Zeeekrom/ai-mini-lab/blob/main/README.zh-CN.md) |
-| **T1.1** | AI 代码安全指纹与脆弱性 Lab | 如何防止 AI 生成代码风格与架构趋同被大规模利用，以及怎么防人物画像拼图（`AntiProfiling`）？ | 进行中（完成首轮沙盒对照） | — | [ai-code-security-showcase](https://github.com/Zeeekrom/ai-code-security-showcase/blob/main/README.zh-CN.md)（首轮实测） |
-| **T1.2** | P-Teardown（跨语言系统反拆） | 不靠死背语法，如何基于语言特性、运行时边界与 AI 惯性坑拆解多语言工程积木？ | 早期实测（已跑通 P1/P9 本地索引） | — | [p-teardown-showcase](https://github.com/Zeeekrom/p-teardown-showcase/blob/main/README.zh-CN.md)（草稿） |
-| **T1.3** | AR 眼镜 AI 逆向 | 如何摸清日常 AR 眼镜的蓝牙协议，自己 DIY 新功能与自定义扩展？ | BLE 层协议已核验 | — | [ar-glasses-ai-reverse-showcase](https://github.com/Zeeekrom/ar-glasses-ai-reverse-showcase/blob/main/README.zh-CN.md)（草稿） |
+| **T1.1** | AI 代码安全指纹与脆弱性 Lab | 如何防止 AI 生成代码风格与架构趋同被大规模利用，以及怎么防人物画像拼图（`AntiProfiling`）？ | 进行中（完成首轮沙盒对照） | 计划回流 P1/P7/P9 与 T3 | [ai-code-security-showcase](https://github.com/Zeeekrom/ai-code-security-showcase/blob/main/README.zh-CN.md)（首轮实测） |
+| **T1.2** | P-Teardown（跨语言系统反拆） | 不靠死背语法，如何基于语言特性、运行时边界与 AI 惯性坑拆解多语言工程积木？ | 早期实测（已跑通 P1/P9 本地索引） | 计划回流 P1/P9/P5 与 C1 | [p-teardown-showcase](https://github.com/Zeeekrom/p-teardown-showcase/blob/main/README.zh-CN.md)（草稿） |
+| **T1.3** | AR 眼镜 AI 逆向 | 如何摸清日常 AR 眼镜的蓝牙协议，自己 DIY 新功能与自定义扩展？ | BLE 层协议已核验，待验证显示 | — | [ar-glasses-ai-reverse-showcase](https://github.com/Zeeekrom/ar-glasses-ai-reverse-showcase/blob/main/README.zh-CN.md)（草稿） |
 | **T1.4** | 本地模型部署 | 在 8 GB 显存 + 32 GB 内存消费级笔记本上部署本地模型，对实际生产生活到底有没有真帮助，还是只是折腾？ | 硬件摸底与候选基线完成 | 服务 T1.1、T1.2 | [local-model-deployment-showcase](https://github.com/Zeeekrom/local-model-deployment-showcase/blob/main/README.zh-CN.md)（草稿） |
 | **T1.5** | AI 基础设施研究（AI Infrastructure Research） | 研究智能体底下那一层基础设施 | 2026-12-11 立项，还没开工 | — | 暂无展示仓库 |
-| **T2** | 自己搭一个编程智能体 | Claude Code、Codex、OpenCode、Pi、Hermes Agent 这类工具，底下是怎么做出来的？ | 在做（完成 5 代理机制拆解与模块 01 验证） | 模块 01 已通过 5/5 单测与 A/B 探针 | [coding-agents-showcase](https://github.com/Zeeekrom/coding-agents-showcase/blob/main/README.zh-CN.md) |
+| **T2** | 自己搭一个编程智能体 | Claude Code、Codex、OpenCode、Pi、Hermes Agent 这类工具，底下是怎么做出来的？ | 在做（完成 5 代理机制拆解与模块 01 验证） | 模块 01 已通过 5/5 单测与 A/B 探针（待实测） | [coding-agents-showcase](https://github.com/Zeeekrom/coding-agents-showcase/blob/main/README.zh-CN.md) |
 | **T3** | AI 验证与评估工具 | 怎么帮非技术人验货 AI/外包产品？ | 在做（P9 基线 + 主线 ① 验货原型已跑通） | P9（`104/107 → 107/107`；`delivery_audit` 103 项全过） | [ai-verification-evaluation-showcase](https://github.com/Zeeekrom/ai-verification-evaluation-showcase/blob/main/README.zh-CN.md) |
 | **T4** | AI Video Lab | 编程智能体做视频能做到哪一步，延伸到 UI/UX 与交互设计时效率与可能性如何？ | 在做（新增视频转资料 + UI/UX 探索） | P1、P3、P5、P6、P9 | [ai-video-showcase](https://github.com/Zeeekrom/ai-video-showcase/blob/main/README.zh-CN.md) |
 | **T5** | AgentOps & DevOps Engineering Lab | 让一个 AI 智能体跑通一次很容易。要让很多个天天跑，怎么测试、审查、监控，出错怎么撤回？ | 在做（108 条单测 + 图谱 v1） | P9（已接 P1/P5 副本同步） | [agentops-devops-lab-showcase](https://github.com/Zeeekrom/agentops-devops-lab-showcase/blob/main/README.zh-CN.md) |
