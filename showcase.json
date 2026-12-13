@@ -109,7 +109,7 @@
       "id": "ai-infrastructure-research",
       "code": "T1.5",
       "title": "AI Infrastructure Research",
-      "zhTitle": "AI Infrastructure Research",
+      "zhTitle": "AI 基础设施研究",
       "line": "Studies the layer underneath agents: compute and inference, memory and data, tools and actions, orchestration and runtime, observability and evaluation.",
       "zhLine": "研究智能体底下那一层（算力和推理、记忆和数据、工具和行动、编排和运行、观测和评测）。",
       "applied": "Launched on 2026-12-11; not started yet, no showcase repository yet.",

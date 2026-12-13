@@ -21,7 +21,7 @@ AI 工具已经进了日常工作，但对多数用它的人来说是黑箱：�
 | **T1.2** | P-Teardown（跨语言系统反拆） | 不靠死背语法，如何基于语言特性、运行时边界与 AI 惯性坑拆解多语言工程积木？ | 早期实测（已跑通 P1/P9 本地索引） | 计划回流 P1/P9/P5 与 C1 | [p-teardown-showcase](https://github.com/Zeeekrom/p-teardown-showcase/blob/main/README.zh-CN.md)（草稿） |
 | **T1.3** | AR 眼镜 AI 逆向 | 如何摸清日常 AR 眼镜的蓝牙协议，自己 DIY 新功能与自定义扩展？ | BLE 层协议已核验，待验证显示 | — | [ar-glasses-ai-reverse-showcase](https://github.com/Zeeekrom/ar-glasses-ai-reverse-showcase/blob/main/README.zh-CN.md)（草稿） |
 | **T1.4** | 本地模型部署 | 在 8 GB 显存 + 32 GB 内存消费级笔记本上部署本地模型，对实际生产生活到底有没有真帮助，还是只是折腾？ | 硬件摸底与候选基线完成 | 服务 T1.1、T1.2 | [local-model-deployment-showcase](https://github.com/Zeeekrom/local-model-deployment-showcase/blob/main/README.zh-CN.md)（草稿） |
-| **T1.5** | AI Infrastructure Research | 研究智能体底下那一层（算力和推理、记忆和数据、工具和行动、编排和运行、观测和评测） | 2026-12-11 立项，还没开工 | — | 暂无展示仓库 |
+| **T1.5** | AI 基础设施研究（AI Infrastructure Research） | 研究智能体底下那一层（算力和推理、记忆和数据、工具和行动、编排和运行、观测和评测） | 2026-12-11 立项，还没开工 | — | 暂无展示仓库 |
 | **T2** | 自己搭一个编程智能体 | Claude Code、Codex、OpenCode、Pi、Hermes Agent 这类工具，底下是怎么做出来的？ | 在做（完成 5 代理机制拆解与模块 01 验证） | 模块 01 已通过 5/5 单测与 A/B 探针（待实测） | [coding-agents-showcase](https://github.com/Zeeekrom/coding-agents-showcase/blob/main/README.zh-CN.md) |
 | **T3** | AI 验证与评估工具 | 怎么帮非技术人验货 AI/外包产品、帮技术人做市场数据与宣发，以及核查反逆向/反蒸馏/反爬虫防线？ | 在做（P9 基线 + 主线 ① 验货原型已跑通） | P9（`104/107 → 107/107`；`delivery_audit` 103 项全过） | [ai-verification-evaluation-showcase](https://github.com/Zeeekrom/ai-verification-evaluation-showcase/blob/main/README.zh-CN.md) |
 | **T4** | AI Video Lab | 编程智能体做视频能做到哪一步，延伸到 UI/UX 与交互设计时效率与可能性如何？ | 在做（新增视频转资料 + UI/UX 探索） | P1、P3、P5、P6、P9 | [ai-video-showcase](https://github.com/Zeeekrom/ai-video-showcase/blob/main/README.zh-CN.md) |
@@ -53,7 +53,7 @@ AI 工具已经进了日常工作，但对多数用它的人来说是黑箱：�
 - **T1.2 · P-Teardown**：不靠死背语法，基于多门编程语言特性、运行时边界与 AI 惯性坑，把真实多语言系统拆解成可独立验收的积木卡片（已在 P1、P9 本地跑通索引与问答）。
 - **T1.3 · AR 眼镜 AI 逆向**：以给个人日常 AR 眼镜 DIY 加新功能为目标，在保住设备不变砖、不拆机的底线下做蓝牙协议映射与自定义客户端开发（BLE 层已核验，下一步验证文本显示）。
 - **T1.4 · 本地模型部署**：在 8 GB 显存 + 32 GB 内存消费级笔记本上，用日常真实任务对比云端 API，检验本地模型对实际生产生活到底有没有真帮助，还是只是硬件折腾。
-- **T1.5 · AI Infrastructure Research**：研究智能体底下那一层（算力和推理、记忆和数据、工具和行动、编排和运行、观测和评测）；2026-12-11 立项，还没开工，暂无展示仓库。
+- **T1.5 · AI 基础设施研究（AI Infrastructure Research）**：研究智能体底下那一层（算力和推理、记忆和数据、工具和行动、编排和运行、观测和评测）；2026-12-11 立项，还没开工，暂无展示仓库。
 
 ### T2 · 自己搭一个编程智能体
 已完成第一步对 Pi、OpenCode、Hermes Agent、Codex 与 Claude Code 的四维机制拆解（工具循环、记忆注入、权限审批、上下文管理），并在 Pi v1.8.0 SDK 上建成第二步 **模块 01（执行前审批门禁 + Plan / 循环护栏）**（`5/5` 集成测试通过，3 任务确定性 A/B 探针中成功拦截 `2` 次 `.env` 越权写入，原生 Pi 则直接覆盖）。下一步是在 Docker 中运行真实大模型横向对照。
