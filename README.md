@@ -27,7 +27,7 @@ The numbers: **T** (technology) studies run from **T1 to T7** (with specialised 
 | **T4** | AI Video Lab | Where do code-rendered films succeed, and how far can AI extend into UI/UX, interaction and experience design efficiency? | In progress (+ video-to-notes & UI/UX probe) | P1, P3, P5, P6, P9 | [ai-video-showcase](https://github.com/Zeeekrom/ai-video-showcase) |
 | **T5** | AgentOps & DevOps Engineering Lab | Getting an AI agent to work once is easy. What does it take to run many of them every day? | In progress (108 tests + Context Graph v1 + 5-min demo) | P9 (plus P1/P5 workspace sync) | [agentops-devops-lab-showcase](https://github.com/Zeeekrom/agentops-devops-lab-showcase) |
 | **T6** | Agent Performance Engineering | Once an agent works, how do you tune it, and how do you prove it got better? | Round 1 done (13 Dec): baseline 83%; none of 3 tuning changes proved a gain; ~97% of time is model generation | Follows up T5 context cuts | [agent-performance-showcase](https://github.com/Zeeekrom/agent-performance-showcase) (Round 1 results) |
-| **T7** | Personal Memory & Intelligence Loop | How do personal memory, raw ideas, local files and external intelligence collide into a continuous output and radar-steering loop? | Memory core verified (bidirectional loop next) | P-series / C2 loop | [personal-memory-radar-showcase](https://github.com/Zeeekrom/personal-memory-radar-showcase) (draft) |
+| **T7** | Personal Memory & Intelligence Loop | Every day, match external intelligence against my projects; how do only the things I approve end up in them? | Running (13 Dec): daily brief (project progress + intelligence triage); AI radar taken over; approve-then-write-back just live | P-series / T5 for execution | [personal-memory-radar-showcase](https://github.com/Zeeekrom/personal-memory-radar-showcase) |
 
 ## Together: towards AI engineering
 
@@ -68,7 +68,7 @@ Acts as auditor and detective across three lines:
 Round 1 target workflow (reusing the multi-tool `payment-reconciliation-engine` copilot loop) and [Inspect AI](https://github.com/UKGovernmentBEIS/inspect_ai) harness with 3 isolated single-variable trials (context pruning/caching, small-model routing, parallel read-only tools) are locked in. If success drops, it is not an improvement. Round 1 (13 Dec 2026; 12 tasks × 5 runs per group on local qwen3 models, $0): the baseline passed 83%, while context trimming (80%), small-model routing with fallback (73%, and slower) and parallel read-only tools (80%) all failed to prove a gain, so none is adopted. About 97% of the time goes to model generation, mostly thinking tokens, so Round 2 will target the model's own output rather than tools or context.
 
 ### T7 · Personal Memory & Intelligence Loop
-Links personal memory, raw everyday ideas, local knowledge and external intelligence into a compounding loop — colliding signals against projects and ideas to drive output, then feeding outcomes back into memory and steering what the radar watches next (with explicit human sign-off before editing any project repository).
+Collect (AI radar, AI inbox, each project's status) → store (memory shared by the coding assistants and a 351-document local index) → compare (candidate to-dos every day) → act (I reply "approve" with numbers in the brief; the next morning they go into the project's status file). Built on the MIT-licensed Hermes Agent; nothing is written without approval and no code is changed; code tasks go to T5.
 
 ## How a study works
 

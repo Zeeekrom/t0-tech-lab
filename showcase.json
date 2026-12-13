@@ -233,19 +233,19 @@
       "code": "T7",
       "title": "Personal Memory & Intelligence Loop",
       "zhTitle": "个人记忆与情报闭环",
-      "line": "How do personal memory, raw ideas, local files and external intelligence collide into a continuous output and radar-steering loop?",
-      "zhLine": "个人记忆、零散 idea、本地资料与外部情报如何双向碰撞、循环产出并反向引导下一轮情报？",
-      "applied": "Local memory & retrieval core verified (persistent memory, 2,000+ doc index, SQLite FTS, MCP tools, console); bidirectional idea collision and reverse radar steering queued next.",
-      "zhApplied": "底层记忆与跨端共享原型已验证（持久记忆、2,000+ 本地资料索引、全文检索、MCP 工具与控制台）；双向 idea 碰撞产出与反向引导雷达接入待推进。",
+      "line": "Every day, match external intelligence against my projects; how do only the things I approve end up in them?",
+      "zhLine": "每天把外部情报和手上的项目对一遍，怎么让我点了头的才落进项目里？",
+      "applied": "Daily brief running (project progress across 20+ projects + intelligence triage with numbered to-dos); AI radar maintained since 13 Dec; reply-to-approve write-back into project status files just live; 351-document local index under privacy rules.",
+      "zhApplied": "每日简报在跑（二十多个项目的进度 + 带编号待办的情报分诊）；12-13 起维护 AI 雷达；回复批准后写回项目状态文件刚上线；351 份本地资料索引，按隐私原则重建。",
       "projects": [],
-      "stage": "Early validation",
-      "zhStage": "早期实测",
+      "stage": "Running",
+      "zhStage": "在跑",
       "repo": {
         "link": "https://github.com/Zeeekrom/personal-memory-radar-showcase",
-        "alt": "Compounding loop connecting personal memory, raw ideas, local files and external intelligence",
-        "zhAlt": "个人记忆、零散 idea、本地资料库与外部情报互相碰撞产出的循环闭环",
-        "line": "Memory & retrieval foundation verified; connecting idea collision, outputs and reverse radar steering next.",
-        "zhLine": "记忆与检索底座已验证；下一步接通 idea 碰撞产出与反向引导雷达闭环。"
+        "alt": "Daily loop: external intelligence matched against projects, written back only after approval",
+        "zhAlt": "每日闭环：外部情报对照项目，批准后才写回",
+        "line": "Daily brief and triage running; approve-then-write-back live; code tasks to T5 next.",
+        "zhLine": "每日简报和分诊在跑；批准后写回已上线；下一步把代码活交给 T5。"
       }
     }
   ]
