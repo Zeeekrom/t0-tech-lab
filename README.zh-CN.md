@@ -10,22 +10,23 @@ AI 工具已经进了日常工作，但对多数用它的人来说是黑箱：�
 
 这个系列专门做这件事。每一项只研究一种技术，弄懂到能拿证据说清它能做什么、不能做什么，再把学到的用进真实项目。
 
-编号：**T**（technology，技术）从 **T1 到 T7**（其中 T1 下设 **T1.1–T1.4** 四个专项），**T0** 就是这个总入口。**P**（project，项目）是我的产品项目，总入口是 **P0** [p0-projects](https://github.com/Zeeekrom/p0-projects/blob/main/README.zh-CN.md)。**C**（思维与雷达）在 **C0** [c0-beyond-code](https://github.com/Zeeekrom/c0-beyond-code/blob/main/README.zh-CN.md)，也可以看 [evanh.dev](https://evanh.dev/zh/)。某一项用进了哪个产品，两个编号都写出来。
+编号：**T**（technology，技术）从 **T1 到 T7**（其中 T1 下设 **T1.1–T1.5** 五个专项），**T0** 就是这个总入口。**P**（project，项目）是我的产品项目，总入口是 **P0** [p0-projects](https://github.com/Zeeekrom/p0-projects/blob/main/README.zh-CN.md)。**C**（思维与雷达）在 **C0** [c0-beyond-code](https://github.com/Zeeekrom/c0-beyond-code/blob/main/README.zh-CN.md)，也可以看 [evanh.dev](https://evanh.dev/zh/)。某一项用进了哪个产品，两个编号都写出来。
 
 ## 现在有哪些
 
 | 编号 | 项目 | 要回答的问题 | 状态 | 用进了 | 去哪看 |
 |---|---|---|---|---|---|
-| **T1** | AI 小实验室（AI Mini Lab） | 别人做出来的好东西，缩小了自己复现一遍，它为什么好，哪些能拿来用？ | 在做（已发第 1 条，并分出 4 个专项） | P3、P6、P9（第 1 条实测参考）+ 孵化 T1.1–T1.4 | [ai-mini-lab](https://github.com/Zeeekrom/ai-mini-lab/blob/main/README.zh-CN.md) |
+| **T1** | AI 小实验室（AI Mini Lab） | 别人做出来的好东西，缩小了自己复现一遍，它为什么好，哪些能拿来用？ | 在做（已发第 1 条，并分出 5 个专项） | P3、P6、P9（第 1 条实测参考）+ 孵化 T1.1–T1.5 | [ai-mini-lab](https://github.com/Zeeekrom/ai-mini-lab/blob/main/README.zh-CN.md) |
 | **T1.1** | AI 代码安全指纹与脆弱性 Lab | 如何防止 AI 生成代码风格与架构趋同被大规模利用，以及怎么防人物画像拼图（`AntiProfiling`）？ | 进行中（完成首轮 7B 模型 Docker 沙盒对照） | 计划回流 P1/P7/P9 与 T3 | [ai-code-security-showcase](https://github.com/Zeeekrom/ai-code-security-showcase/blob/main/README.zh-CN.md)（首轮实测） |
 | **T1.2** | P-Teardown（跨语言系统反拆） | 不靠死背语法，如何基于语言特性、运行时边界与 AI 惯性坑拆解多语言工程积木？ | 早期实测（已跑通 P1/P9 本地索引） | 计划回流 P1/P9/P5 与 C1 | [p-teardown-showcase](https://github.com/Zeeekrom/p-teardown-showcase/blob/main/README.zh-CN.md)（草稿） |
 | **T1.3** | AR 眼镜 AI 逆向 | 如何摸清日常 AR 眼镜的蓝牙协议，自己 DIY 新功能与自定义扩展？ | BLE 层协议已核验，待验证显示 | — | [ar-glasses-ai-reverse-showcase](https://github.com/Zeeekrom/ar-glasses-ai-reverse-showcase/blob/main/README.zh-CN.md)（草稿） |
 | **T1.4** | 本地模型部署 | 在 8 GB 显存 + 32 GB 内存消费级笔记本上部署本地模型，对实际生产生活到底有没有真帮助，还是只是折腾？ | 硬件摸底与候选基线完成 | 服务 T1.1、T1.2 | [local-model-deployment-showcase](https://github.com/Zeeekrom/local-model-deployment-showcase/blob/main/README.zh-CN.md)（草稿） |
+| **T1.5** | AI Infrastructure Research | 研究智能体底下那一层（算力和推理、记忆和数据、工具和行动、编排和运行、观测和评测） | 2026-12-11 立项，还没开工 | — | 暂无展示仓库 |
 | **T2** | 自己搭一个编程智能体 | Claude Code、Codex、OpenCode、Pi、Hermes Agent 这类工具，底下是怎么做出来的？ | 在做（完成 5 代理机制拆解与模块 01 验证） | 模块 01 已通过 5/5 单测与 A/B 探针（待实测） | [coding-agents-showcase](https://github.com/Zeeekrom/coding-agents-showcase/blob/main/README.zh-CN.md) |
 | **T3** | AI 验证与评估工具 | 怎么帮非技术人验货 AI/外包产品、帮技术人做市场数据与宣发，以及核查反逆向/反蒸馏/反爬虫防线？ | 在做（P9 基线 + 主线 ① 验货原型已跑通） | P9（`104/107 → 107/107`；`delivery_audit` 103 项全过） | [ai-verification-evaluation-showcase](https://github.com/Zeeekrom/ai-verification-evaluation-showcase/blob/main/README.zh-CN.md) |
 | **T4** | AI Video Lab | 编程智能体做视频能做到哪一步，延伸到 UI/UX 与交互设计时效率与可能性如何？ | 在做（新增视频转资料 + UI/UX 探索） | P1、P3、P5、P6、P9 | [ai-video-showcase](https://github.com/Zeeekrom/ai-video-showcase/blob/main/README.zh-CN.md) |
 | **T5** | AgentOps & DevOps Engineering Lab | 让一个 AI 智能体跑通一次很容易。要让很多个天天跑，怎么测试、审查、监控，出错怎么撤回？ | 在做（108 条单测 + 图谱 v1 + 5 分钟演示） | P9（已接 P1/P5 副本同步） | [agentops-devops-lab-showcase](https://github.com/Zeeekrom/agentops-devops-lab-showcase/blob/main/README.zh-CN.md) |
-| **T6** | 智能体性能工程 | 智能体跑通以后怎么调优，又怎么证明它真的变好了？ | 已立项（已定稿靶场与 Inspect AI 方案，0 实测） | 承接 T5 上下文压缩实测 | [agent-performance-showcase](https://github.com/Zeeekrom/agent-performance-showcase/blob/main/README.zh-CN.md)（方案已定） |
+| **T6** | 智能体性能工程 | 智能体跑通以后怎么调优，又怎么证明它真的变好了？ | 首轮实验已于 2026-12-13 跑完，结果整理后再公开 | 承接 T5 上下文压缩实测 | [agent-performance-showcase](https://github.com/Zeeekrom/agent-performance-showcase/blob/main/README.zh-CN.md)（方案已定） |
 | **T7** | 个人记忆与情报闭环 | 个人记忆、零散 idea、本地资料与外部情报如何双向碰撞、循环产出并反向引导下一轮情报？ | 记忆底座已验证（待接双向循环） | P 系列 / C2 雷达 | [personal-memory-radar-showcase](https://github.com/Zeeekrom/personal-memory-radar-showcase/blob/main/README.zh-CN.md)（草稿） |
 
 ## 合起来看：往 AI Engineer 走
@@ -38,7 +39,7 @@ AI 工具已经进了日常工作，但对多数用它的人来说是黑箱：�
 | 检索、本地推理、硬件逆向与小规模复现 | **T1**（第 1 条已完成）· **T1.2** · **T1.3** · **T1.4** |
 | 安全、反画像、评测与对抗核查：防趋同、反逆向/反蒸馏/反爬虫、跨人群验货与市场支持 | **T1.1**（首轮沙盒对照）· **T3**（P9 + 验货原型已跑通） |
 | 上线运维：CI/CD、容器、监控、副本同步、回滚 | **T5**（在做） |
-| 调优：提示词、上下文、检索、缓存、路由、要不要微调 | **T6**（方案定稿，0 实测） |
+| 调优：提示词、上下文、检索、缓存、路由、要不要微调 | **T6**（首轮实验已于 2026-12-13 跑完，结果整理后再公开） |
 | 产品视频表达、UI/UX 与交互设计探索 | **T4**（在做） |
 | 全栈和产品：前后端、数据库、认证 | **P 系列**，见 [P0](https://github.com/Zeeekrom/p0-projects/blob/main/README.zh-CN.md) |
 
@@ -46,12 +47,13 @@ AI 工具已经进了日常工作，但对多数用它的人来说是黑箱：�
 
 以下项目处于立项预告或早期原型验证阶段；公开页面只写问题边界与阶段结果，不公开内部选型清单、提示词与实现配方。
 
-### T1 · AI 小实验室（及 T1.1–T1.4 四个专项）
-每周都有新论文、新仓库、新玩法，收藏很容易，弄懂要自己做。**T1** 每次挑一个缩到几天内复现——已发布条目 01（干净室复现 `BasicByteBPE` / `RegexByteBPE` 并完成中英 Token 开销实测，`7` 项单测全过：实证 `o200k_base` 比 `cl100k_base` 省 `29.5%` 中文 token、暴力 `ids[:k]` 切片带来 `5.9%–62.9%` UTF-8 乱码率）；同时从中孵化出四个独立推进的专项：
+### T1 · AI 小实验室（及 T1.1–T1.5 五个专项）
+每周都有新论文、新仓库、新玩法，收藏很容易，弄懂要自己做。**T1** 每次挑一个缩到几天内复现——已发布条目 01（干净室复现 `BasicByteBPE` / `RegexByteBPE` 并完成中英 Token 开销实测，`7` 项单测全过：实证 `o200k_base` 比 `cl100k_base` 省 `29.5%` 中文 token、暴力 `ids[:k]` 切片带来 `5.9%–62.9%` UTF-8 乱码率）；同时从中孵化出五个独立推进的专项：
 - **T1.1 · AI 代码安全指纹与脆弱性 Lab**：研究如何防止 AI 编程智能体生成趋同的代码风格与项目架构被批量利用，并显式并入 `AntiProfiling`（反人物画像）。已完成首轮 Docker 只读断网沙盒对照（`qwen2.5-coder:7b` 9 类任务 54 样本 42 容器实跑）：AST 相似度降 `54.1%`、静态 CWE 与反画像暴露均降 `75.0%`，但也验证仅靠提示词仍漏约 `33%` 漏洞及跨生态依赖混入，需静态门禁与容器冒烟兜底。
 - **T1.2 · P-Teardown**：不靠死背语法，基于多门编程语言特性、运行时边界与 AI 惯性坑，把真实多语言系统拆解成可独立验收的积木卡片（已在 P1、P9 本地跑通索引与问答）。
 - **T1.3 · AR 眼镜 AI 逆向**：以给个人日常 AR 眼镜 DIY 加新功能为目标，在保住设备不变砖、不拆机的底线下做蓝牙协议映射与自定义客户端开发（BLE 层已核验，下一步验证文本显示）。
 - **T1.4 · 本地模型部署**：在 8 GB 显存 + 32 GB 内存消费级笔记本上，用日常真实任务对比云端 API，检验本地模型对实际生产生活到底有没有真帮助，还是只是硬件折腾。
+- **T1.5 · AI Infrastructure Research**：研究智能体底下那一层（算力和推理、记忆和数据、工具和行动、编排和运行、观测和评测）；2026-12-11 立项，还没开工，暂无展示仓库。
 
 ### T2 · 自己搭一个编程智能体
 已完成第一步对 Pi、OpenCode、Hermes Agent、Codex 与 Claude Code 的四维机制拆解（工具循环、记忆注入、权限审批、上下文管理），并在 Pi v1.8.0 SDK 上建成第二步 **模块 01（执行前审批门禁 + Plan / 循环护栏）**（`5/5` 集成测试通过，3 任务确定性 A/B 探针中成功拦截 `2` 次 `.env` 越权写入，原生 Pi 则直接覆盖）。下一步是在 Docker 中运行真实大模型横向对照。
@@ -62,7 +64,7 @@ AI 工具已经进了日常工作，但对多数用它的人来说是黑箱：�
 - **审核员与侦探式对抗检查**：检查产品和内容面对**反逆向、反蒸馏、反爬虫**时的防护有效性（准备中）。
 
 ### T6 · 智能体性能工程：调优，并证明真的变好了
-首轮靶场（复用 `payment-reconciliation-engine` 多工具运维 Copilot 循环）与 [Inspect AI](https://github.com/UKGovernmentBEIS/inspect_ai) 评测底座及三项单变量对照方案已定稿（0 实测）：每轮只改一个变量（上下文裁剪与缓存、小模型路由与回退、只读工具并行），成功率下降即判为无效改动。
+首轮靶场（复用 `payment-reconciliation-engine` 多工具运维 Copilot 循环）与 [Inspect AI](https://github.com/UKGovernmentBEIS/inspect_ai) 评测底座及三项单变量对照方案已定稿：每轮只改一个变量（上下文裁剪与缓存、小模型路由与回退、只读工具并行），成功率下降即判为无效改动。首轮实验已于 2026-12-13 跑完，结果整理后再公开。
 
 ### T7 · 个人记忆与情报闭环
 把个人记忆、个人日常 idea、本地积累的资料库和外部情报串联起来互相碰撞，形成不断循环产出的闭环，同时根据手头卡点反向引导下一轮情报方向（直接修改项目仓库须经人工确认）。
@@ -92,6 +94,6 @@ T4 还给两个没有 P 编号的已完成作品做过影片：[Little Red: Sequ
 
 有问题，或者想约个通话现场看：[领英私信我](https://www.linkedin.com/in/evan-h-165976301/)，或发邮件到 [yuxianghuang2026@gmail.com](mailto:yuxianghuang2026@gmail.com)。
 
-还在做，最后更新于 2026 年 12 月 7 日。这些是个人的独立研究，和任何厂商没有关系，也没有得到它们的认可。每个项目的仓库各有自己的许可和条款。
+还在做，最后更新于 2026 年 12 月 13 日。这些是个人的独立研究，和任何厂商没有关系，也没有得到它们的认可。每个项目的仓库各有自己的许可和条款。
 
 © 2026 T0 Technology Lab，保留所有权利，见 [LICENSE](LICENSE)。未经书面许可，本仓库的内容不得复制、转载或改编，不得抓取、批量下载，也不得用来训练或评测 AI 模型。欢迎分享链接。条款由 AI 协助起草，未经律师审阅。
