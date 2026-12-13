@@ -215,17 +215,17 @@
       "zhTitle": "智能体性能工程",
       "line": "Once an agent works, how do you tune it, and how do you prove it got better?",
       "zhLine": "智能体跑通以后怎么调优，又怎么证明它真的变好了？",
-      "applied": "Round 1 run completed on 2026-12-13, results will be published after write-up; Round 1 workflow (payment-reconciliation-engine copilot loop), Inspect AI evaluation harness and 3 isolated single-variable trials locked in.",
-      "zhApplied": "首轮实验已于 2026-12-13 跑完，结果整理后再公开；首轮复用 payment-reconciliation-engine 运维 Copilot 流程、Inspect AI 评测底座与三项单变量对照方案已定稿。",
+      "applied": "Round 1 done on 2026-12-13 (payment-reconciliation-engine copilot loop, Inspect AI, 12 tasks × 5 runs per group on local qwen3, $0): baseline 83%; context trimming, model routing and parallel tools all failed to prove a gain; ~97% of time is model generation.",
+      "zhApplied": "首轮已于 2026-12-13 跑完（复用 payment-reconciliation-engine 运维 Copilot 流程，Inspect AI，本地 qwen3 每组 12 题 × 5 遍，$0）：基线通过率 83%；上下文裁剪、模型路由、工具并行都没证明有效；约 97% 的时间花在模型生成上。",
       "projects": [],
-      "stage": "Round 1 run; results pending",
-      "zhStage": "首轮已跑完，结果整理后公开",
+      "stage": "Round 1: no win yet",
+      "zhStage": "首轮：暂无有效优化",
       "repo": {
         "link": "https://github.com/Zeeekrom/agent-performance-showcase",
         "alt": "One setting changed, the same tasks before and after, compared on success, latency and cost",
         "zhAlt": "只改一处设置，同一组任务前后对比，看成功率、延迟和花费",
-        "line": "Round 1 workflow and Inspect AI harness selected, isolating context pruning, routing and parallel tool calls; Round 1 run completed on 2026-12-13, results will be published after write-up.",
-        "zhLine": "首轮靶场与 Inspect AI 评测方案已定，逐一隔离测试上下文裁剪、小模型路由与工具并行；首轮实验已于 2026-12-13 跑完，结果整理后再公开。"
+        "line": "Round 1 on local models ($0): baseline 83%; context trimming, routing and parallel tools not proven effective; the bottleneck is model generation (~97% of time).",
+        "zhLine": "首轮在本地模型上跑（$0）：基线通过率 83%；上下文裁剪、模型路由、工具并行都没证明有效；瓶颈在模型生成（约占 97% 的时间）。"
       }
     },
     {

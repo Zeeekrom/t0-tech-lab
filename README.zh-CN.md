@@ -26,7 +26,7 @@ AI 工具已经进了日常工作，但对多数用它的人来说是黑箱：�
 | **T3** | AI 验证与评估工具 | 怎么帮非技术人验货 AI/外包产品、帮技术人做市场数据与宣发，以及核查反逆向/反蒸馏/反爬虫防线？ | 在做（P9 基线 + 主线 ① 验货原型已跑通） | P9（`104/107 → 107/107`；`delivery_audit` 103 项全过） | [ai-verification-evaluation-showcase](https://github.com/Zeeekrom/ai-verification-evaluation-showcase/blob/main/README.zh-CN.md) |
 | **T4** | AI Video Lab | 编程智能体做视频能做到哪一步，延伸到 UI/UX 与交互设计时效率与可能性如何？ | 在做（新增视频转资料 + UI/UX 探索） | P1、P3、P5、P6、P9 | [ai-video-showcase](https://github.com/Zeeekrom/ai-video-showcase/blob/main/README.zh-CN.md) |
 | **T5** | AgentOps & DevOps Engineering Lab | 让一个 AI 智能体跑通一次很容易。要让很多个天天跑，怎么测试、审查、监控，出错怎么撤回？ | 在做（108 条单测 + 图谱 v1 + 5 分钟演示） | P9（已接 P1/P5 副本同步） | [agentops-devops-lab-showcase](https://github.com/Zeeekrom/agentops-devops-lab-showcase/blob/main/README.zh-CN.md) |
-| **T6** | 智能体性能工程 | 智能体跑通以后怎么调优，又怎么证明它真的变好了？ | 首轮实验已于 2026-12-13 跑完，结果整理后再公开 | 承接 T5 上下文压缩实测 | [agent-performance-showcase](https://github.com/Zeeekrom/agent-performance-showcase/blob/main/README.zh-CN.md)（方案已定） |
+| **T6** | 智能体性能工程 | 智能体跑通以后怎么调优，又怎么证明它真的变好了？ | 首轮已跑完（12-13）：基线通过率 83%，三项优化都没证明有效；约 97% 的时间花在模型生成上 | 承接 T5 上下文压缩实测 | [agent-performance-showcase](https://github.com/Zeeekrom/agent-performance-showcase/blob/main/README.zh-CN.md)（首轮结果） |
 | **T7** | 个人记忆与情报闭环 | 个人记忆、零散 idea、本地资料与外部情报如何双向碰撞、循环产出并反向引导下一轮情报？ | 记忆底座已验证（待接双向循环） | P 系列 / C2 雷达 | [personal-memory-radar-showcase](https://github.com/Zeeekrom/personal-memory-radar-showcase/blob/main/README.zh-CN.md)（草稿） |
 
 ## 合起来看：往 AI Engineer 走
@@ -39,7 +39,7 @@ AI 工具已经进了日常工作，但对多数用它的人来说是黑箱：�
 | 检索、本地推理、硬件逆向与小规模复现 | **T1**（第 1 条已完成）· **T1.2** · **T1.3** · **T1.4** |
 | 安全、反画像、评测与对抗核查：防趋同、反逆向/反蒸馏/反爬虫、跨人群验货与市场支持 | **T1.1**（首轮沙盒对照）· **T3**（P9 + 验货原型已跑通） |
 | 上线运维：CI/CD、容器、监控、副本同步、回滚 | **T5**（在做） |
-| 调优：提示词、上下文、检索、缓存、路由、要不要微调 | **T6**（首轮实验已于 2026-12-13 跑完，结果整理后再公开） |
+| 调优：提示词、上下文、检索、缓存、路由、要不要微调 | **T6**（首轮：暂无被证明有效的优化，瓶颈定位在模型生成） |
 | 产品视频表达、UI/UX 与交互设计探索 | **T4**（在做） |
 | 全栈和产品：前后端、数据库、认证 | **P 系列**，见 [P0](https://github.com/Zeeekrom/p0-projects/blob/main/README.zh-CN.md) |
 
@@ -64,7 +64,7 @@ AI 工具已经进了日常工作，但对多数用它的人来说是黑箱：�
 - **审核员与侦探式对抗检查**：检查产品和内容面对**反逆向、反蒸馏、反爬虫**时的防护有效性（准备中）。
 
 ### T6 · 智能体性能工程：调优，并证明真的变好了
-首轮靶场（复用 `payment-reconciliation-engine` 多工具运维 Copilot 循环）与 [Inspect AI](https://github.com/UKGovernmentBEIS/inspect_ai) 评测底座及三项单变量对照方案已定稿：每轮只改一个变量（上下文裁剪与缓存、小模型路由与回退、只读工具并行），成功率下降即判为无效改动。首轮实验已于 2026-12-13 跑完，结果整理后再公开。
+首轮靶场（复用 `payment-reconciliation-engine` 多工具运维 Copilot 循环）与 [Inspect AI](https://github.com/UKGovernmentBEIS/inspect_ai) 评测底座及三项单变量对照方案已定稿：每轮只改一个变量（上下文裁剪与缓存、小模型路由与回退、只读工具并行），成功率下降即判为无效改动。首轮（2026-12-13，本地 qwen3 模型，每组 12 题 × 5 遍，$0）：基线通过率 83%，上下文裁剪（80%）、小模型路由与回退（73%，还更慢）、只读工具并行（80%）都没证明有效，一项都不采纳。约 97% 的时间花在模型生成上，大部分是思考 token，所以第二轮改从模型自身的输出下手，不再抠工具和上下文。
 
 ### T7 · 个人记忆与情报闭环
 把个人记忆、个人日常 idea、本地积累的资料库和外部情报串联起来互相碰撞，形成不断循环产出的闭环，同时根据手头卡点反向引导下一轮情报方向（直接修改项目仓库须经人工确认）。

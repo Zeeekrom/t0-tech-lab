@@ -26,7 +26,7 @@ The numbers: **T** (technology) studies run from **T1 to T7** (with specialised 
 | **T3** | AI Verification & Evaluation Tools | How do we verify AI/outsourced builds for non-technical buyers, help tech teams with GTM/analytics/launch, and audit anti-scraping/reverse/distillation defenses? | In progress (P9 baseline + Track 1 prototype verified) | P9 (`104/107 → 107/107`; `delivery_audit` 103 tests passed) | [ai-verification-evaluation-showcase](https://github.com/Zeeekrom/ai-verification-evaluation-showcase) |
 | **T4** | AI Video Lab | Where do code-rendered films succeed, and how far can AI extend into UI/UX, interaction and experience design efficiency? | In progress (+ video-to-notes & UI/UX probe) | P1, P3, P5, P6, P9 | [ai-video-showcase](https://github.com/Zeeekrom/ai-video-showcase) |
 | **T5** | AgentOps & DevOps Engineering Lab | Getting an AI agent to work once is easy. What does it take to run many of them every day? | In progress (108 tests + Context Graph v1 + 5-min demo) | P9 (plus P1/P5 workspace sync) | [agentops-devops-lab-showcase](https://github.com/Zeeekrom/agentops-devops-lab-showcase) |
-| **T6** | Agent Performance Engineering | Once an agent works, how do you tune it, and how do you prove it got better? | Round 1 run completed on 2026-12-13; results will be published after write-up | Follows up T5 context cuts | [agent-performance-showcase](https://github.com/Zeeekrom/agent-performance-showcase) (spec locked) |
+| **T6** | Agent Performance Engineering | Once an agent works, how do you tune it, and how do you prove it got better? | Round 1 done (13 Dec): baseline 83%; none of 3 tuning changes proved a gain; ~97% of time is model generation | Follows up T5 context cuts | [agent-performance-showcase](https://github.com/Zeeekrom/agent-performance-showcase) (Round 1 results) |
 | **T7** | Personal Memory & Intelligence Loop | How do personal memory, raw ideas, local files and external intelligence collide into a continuous output and radar-steering loop? | Memory core verified (bidirectional loop next) | P-series / C2 loop | [personal-memory-radar-showcase](https://github.com/Zeeekrom/personal-memory-radar-showcase) (draft) |
 
 ## Together: towards AI engineering
@@ -39,7 +39,7 @@ Put together, these studies cover the main parts of an AI engineer's work. Some 
 | Retrieval, local inference, reverse engineering & small reproductions | **T1** (Entry 01 done) · **T1.2** · **T1.3** · **T1.4** |
 | Security, anti-profiling & detective auditing: uniform-code risks, anti-reverse/distillation/scraping, cross-audience verification | **T1.1** (Round 1 sandbox) · **T3** (P9 + delivery audit prototype verified) |
 | Running in production: CI/CD, containers, monitoring, workspace sync, rollback | **T5** (in progress) |
-| Tuning: prompts, context, retrieval, caching, routing, whether to fine-tune | **T6** (Round 1 run completed on 2026-12-13; results will be published after write-up) |
+| Tuning: prompts, context, retrieval, caching, routing, whether to fine-tune | **T6** (Round 1: no tuning change proved a gain yet; bottleneck located in model generation) |
 | Product video communication, UI/UX & interaction design exploration | **T4** (in progress) |
 | Full-stack and product: front end, back end, databases, sign-in | **P series**, see [P0](https://github.com/Zeeekrom/p0-projects) |
 
@@ -65,7 +65,7 @@ Acts as auditor and detective across three lines:
 - **Adversarial defense auditing:** test resistance against reverse engineering, model/prompt distillation and automated scraping (in design).
 
 ### T6 · Agent Performance Engineering: tune it, and prove it got better
-Round 1 target workflow (reusing the multi-tool `payment-reconciliation-engine` copilot loop) and [Inspect AI](https://github.com/UKGovernmentBEIS/inspect_ai) harness with 3 isolated single-variable trials (context pruning/caching, small-model routing, parallel read-only tools) are locked in. If success drops, it is not an improvement. Round 1 run completed on 2026-12-13; results will be published after write-up.
+Round 1 target workflow (reusing the multi-tool `payment-reconciliation-engine` copilot loop) and [Inspect AI](https://github.com/UKGovernmentBEIS/inspect_ai) harness with 3 isolated single-variable trials (context pruning/caching, small-model routing, parallel read-only tools) are locked in. If success drops, it is not an improvement. Round 1 (13 Dec 2026; 12 tasks × 5 runs per group on local qwen3 models, $0): the baseline passed 83%, while context trimming (80%), small-model routing with fallback (73%, and slower) and parallel read-only tools (80%) all failed to prove a gain, so none is adopted. About 97% of the time goes to model generation, mostly thinking tokens, so Round 2 will target the model's own output rather than tools or context.
 
 ### T7 · Personal Memory & Intelligence Loop
 Links personal memory, raw everyday ideas, local knowledge and external intelligence into a compounding loop — colliding signals against projects and ideas to drive output, then feeding outcomes back into memory and steering what the radar watches next (with explicit human sign-off before editing any project repository).
