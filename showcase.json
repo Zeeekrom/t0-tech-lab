@@ -244,7 +244,7 @@
         "link": "https://github.com/Zeeekrom/personal-memory-radar-showcase",
         "alt": "Daily loop: external intelligence matched against projects, written back only after approval",
         "zhAlt": "每日闭环：外部情报对照项目，批准后才写回",
-        "line": "Daily brief and triage running; approve-then-write-back live; code work goes to T5's AI workers and reaches the real repository only after I approve it again.",
+        "line": "Daily brief and triage running; approve-then-write-back live; code goes to T5's AI workers; nothing lands until I approve it.",
         "zhLine": "每日简报和分诊在跑；批准后写回已上线；代码活交给 T5 的 AI 员工，进真仓库要我再点一次头。"
       }
     }
