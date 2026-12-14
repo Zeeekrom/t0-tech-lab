@@ -10,7 +10,7 @@ AI 工具已经进了日常工作，但对多数用它的人来说是黑箱：�
 
 这个系列专门做这件事。每一项只研究一种技术，弄懂到能拿证据说清它能做什么、不能做什么，再把学到的用进真实项目。
 
-编号：**T**（technology，技术）从 **T1 到 T7**（其中 T1 下设 **T1.1–T1.5** 五个专项），**T0** 就是这个总入口。**P**（project，项目）是我的产品项目，总入口是 **P0** [p0-projects](https://github.com/Zeeekrom/p0-projects/blob/main/README.zh-CN.md)。**C**（思维与雷达）在 **C0** [c0-beyond-code](https://github.com/Zeeekrom/c0-beyond-code/blob/main/README.zh-CN.md)，也可以看 [evanh.dev](https://evanh.dev/zh/)。某一项用进了哪个产品，两个编号都写出来。
+编号：**T**（technology，技术）从 **T1 到 T8**（其中 T1 下设 **T1.1–T1.5** 五个专项），**T0** 就是这个总入口。**P**（project，项目）是我的产品项目，总入口是 **P0** [p0-projects](https://github.com/Zeeekrom/p0-projects/blob/main/README.zh-CN.md)。**C**（思维与雷达）在 **C0** [c0-beyond-code](https://github.com/Zeeekrom/c0-beyond-code/blob/main/README.zh-CN.md)，也可以看 [evanh.dev](https://evanh.dev/zh/)。某一项用进了哪个产品，两个编号都写出来。
 
 ## 现在有哪些
 
@@ -21,13 +21,15 @@ AI 工具已经进了日常工作，但对多数用它的人来说是黑箱：�
 | **T1.2** | P-Teardown（跨语言系统反拆） | 不靠死背语法，如何基于语言特性、运行时边界与 AI 惯性坑拆解多语言工程积木？ | 早期实测（已跑通 P1/P9 本地索引） | 计划回流 P1/P9/P5 与 C1 | [p-teardown-showcase](https://github.com/Zeeekrom/p-teardown-showcase/blob/main/README.zh-CN.md)（草稿） |
 | **T1.3** | AR 眼镜 AI 逆向 | 如何摸清日常 AR 眼镜的蓝牙协议，自己 DIY 新功能与自定义扩展？ | BLE 层协议已核验，待验证显示 | — | [ar-glasses-ai-reverse-showcase](https://github.com/Zeeekrom/ar-glasses-ai-reverse-showcase/blob/main/README.zh-CN.md)（草稿） |
 | **T1.4** | 本地模型部署 | 在 8 GB 显存 + 32 GB 内存消费级笔记本上部署本地模型，对实际生产生活到底有没有真帮助，还是只是折腾？ | 硬件摸底与候选基线完成 | 服务 T1.1、T1.2 | [local-model-deployment-showcase](https://github.com/Zeeekrom/local-model-deployment-showcase/blob/main/README.zh-CN.md)（草稿） |
-| **T1.5** | AI 基础设施研究（AI Infrastructure Research） | 研究智能体底下那一层基础设施 | 2026-12-11 立项，还没开工 | — | 暂无展示仓库 |
+| **T1.5** | AI 基础设施研究（AI Infrastructure Research） | 研究智能体底下那一层基础设施 | 2026-12-11 立项，还没开工 | — | [ai-infrastructure-research-showcase](https://github.com/Zeeekrom/ai-infrastructure-research-showcase/blob/main/README.zh-CN.md) |
 | **T2** | 自己搭一个编程智能体 | Claude Code、Codex、OpenCode、Pi、Hermes Agent 这类工具，底下是怎么做出来的？ | 在做（完成 5 代理机制拆解与模块 01 验证） | 模块 01 已通过 5/5 单测与 A/B 探针（待实测） | [coding-agents-showcase](https://github.com/Zeeekrom/coding-agents-showcase/blob/main/README.zh-CN.md) |
+| **T2.1** | 智能体功能演化日志（Agent Feature Evolution） | 编程智能体的一个能力，在各家工具里怎么一版一版变完善？每一步附官方出处 | 2026-12-11 立项；方案写好，还没开始收集 | T2 | [agent-feature-evolution-showcase](https://github.com/Zeeekrom/agent-feature-evolution-showcase/blob/main/README.zh-CN.md) |
 | **T3** | AI 验证与评估工具 | 怎么帮非技术人验货 AI/外包产品？ | 在做（P9 基线 + 主线 ① 验货原型已跑通） | P9（`104/107 → 107/107`；`delivery_audit` 103 项全过） | [ai-verification-evaluation-showcase](https://github.com/Zeeekrom/ai-verification-evaluation-showcase/blob/main/README.zh-CN.md) |
 | **T4** | AI Video Lab | 编程智能体做视频能做到哪一步，延伸到 UI/UX 与交互设计时效率与可能性如何？ | 在做（新增视频转资料 + UI/UX 探索） | P1、P3、P5、P6、P9 | [ai-video-showcase](https://github.com/Zeeekrom/ai-video-showcase/blob/main/README.zh-CN.md) |
 | **T5** | AgentOps & DevOps Engineering Lab | 让一个 AI 智能体跑通一次很容易。要让很多个天天跑，怎么测试、审查、监控，出错怎么撤回？ | 在做（108 条单测 + 图谱 v1） | P9（已接 P1/P5 副本同步） | [agentops-devops-lab-showcase](https://github.com/Zeeekrom/agentops-devops-lab-showcase/blob/main/README.zh-CN.md) |
 | **T6** | 智能体性能工程 | 智能体跑通以后怎么调优，又怎么证明它真的变好了？ | 首轮已跑完（12-13）：基线通过率 83%，三项优化都没证明有效；约 97% 的时间花在模型生成上 | 承接 T5 上下文压缩实测 | [agent-performance-showcase](https://github.com/Zeeekrom/agent-performance-showcase/blob/main/README.zh-CN.md)（首轮结果） |
 | **T7** | 个人记忆与情报闭环 | 每天把外部情报和手上的项目对一遍，怎么让我点了头的才落进项目里？ | 在跑（12-13）：每日简报（项目进度 + 情报分诊）；接手 AI 雷达；批准后写回项目刚上线 | P 系列 / T5 执行 | [personal-memory-radar-showcase](https://github.com/Zeeekrom/personal-memory-radar-showcase/blob/main/README.zh-CN.md) |
+| **T8** | 游戏灵感与研发库（Game Research Lab） | 一个人怎么做游戏？拆别人的游戏、试 AI 工具，学到的先用在 T8.1 视觉小说《小红帽：后传》上 | 2026-12-13 立项；研究阶段，还没有可玩原型 | T8.1 | [game-research-lab-showcase](https://github.com/Zeeekrom/game-research-lab-showcase/blob/main/README.zh-CN.md) |
 
 ## 合起来看：往 AI Engineer 走
 
@@ -53,7 +55,7 @@ AI 工具已经进了日常工作，但对多数用它的人来说是黑箱：�
 - **T1.2 · P-Teardown**：不靠死背语法，基于多门编程语言特性、运行时边界与 AI 惯性坑，把真实多语言系统拆解成可独立验收的积木卡片（已在 P1、P9 本地跑通索引与问答）。
 - **T1.3 · AR 眼镜 AI 逆向**：以给个人日常 AR 眼镜 DIY 加新功能为目标，在保住设备不变砖、不拆机的底线下做蓝牙协议映射与自定义客户端开发（BLE 层已核验，下一步验证文本显示）。
 - **T1.4 · 本地模型部署**：在 8 GB 显存 + 32 GB 内存消费级笔记本上，用日常真实任务对比云端 API，检验本地模型对实际生产生活到底有没有真帮助，还是只是硬件折腾。
-- **T1.5 · AI 基础设施研究（AI Infrastructure Research）**：研究智能体底下那一层基础设施；2026-12-11 立项，还没开工，暂无展示仓库。
+- **T1.5 · AI 基础设施研究（AI Infrastructure Research）**：研究智能体底下那一层基础设施；2026-12-11 立项，还没开工；展示仓库：[ai-infrastructure-research-showcase](https://github.com/Zeeekrom/ai-infrastructure-research-showcase/blob/main/README.zh-CN.md)。
 
 ### T2 · 自己搭一个编程智能体
 已完成第一步对 Pi、OpenCode、Hermes Agent、Codex 与 Claude Code 的四维机制拆解，并在 Pi SDK 上建成第二步 **模块 01（执行前审批门禁 + Plan / 循环护栏）**（`5/5` 集成测试通过，3 任务确定性 A/B 探针中成功拦截 `2` 次 `.env` 越权写入，原生 Pi 则直接覆盖）。下一步是真实大模型横向对照。
