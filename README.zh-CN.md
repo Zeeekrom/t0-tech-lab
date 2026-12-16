@@ -10,7 +10,7 @@ AI 工具已经进了日常工作，但对多数用它的人来说是黑箱：�
 
 这个系列专门做这件事。每一项只研究一种技术，弄懂到能拿证据说清它能做什么、不能做什么，再把学到的用进真实项目。
 
-编号：**T**（technology，技术）从 **T1 到 T8**（其中 T1 下设 **T1.1–T1.5** 五个专项），**T0** 就是这个总入口。**P**（project，项目）是我的产品项目，总入口是 **P0** [p0-projects](https://github.com/Zeeekrom/p0-projects/blob/main/README.zh-CN.md)。**C**（思维与雷达）在 **C0** [c0-beyond-code](https://github.com/Zeeekrom/c0-beyond-code/blob/main/README.zh-CN.md)，也可以看 [evanh.dev](https://evanh.dev/zh/)。某一项用进了哪个产品，两个编号都写出来。
+编号：**T**（technology，技术）从 **T1 到 T7**（其中 T1 下设 **T1.1–T1.5** 五个专项、T2 下设 **T2.1**），**T0** 就是这个总入口。**P**（project，项目）是我的产品项目，总入口是 **P0** [p0-projects](https://github.com/Zeeekrom/p0-projects/blob/main/README.zh-CN.md)。**C**（思维与雷达）在 **C0** [c0-beyond-code](https://github.com/Zeeekrom/c0-beyond-code/blob/main/README.zh-CN.md)，也可以看 [evanh.dev](https://evanh.dev/zh/)。某一项用进了哪个产品，两个编号都写出来。（注：原 **T8 / T8.1** 游戏灵感与研发库已于 2026 年 12 月 16 日整体迁入 P 系列，编为 **P12 / P12.1**。）
 
 ## 现在有哪些
 
@@ -29,7 +29,6 @@ AI 工具已经进了日常工作，但对多数用它的人来说是黑箱：�
 | **T5** | AgentOps & DevOps Engineering Lab | 让一个 AI 智能体跑通一次很容易。要让很多个天天跑，怎么测试、审查、监控，出错怎么撤回？ | 在做（108 条单测 + 图谱 v1） | P9（已接 P1/P5 副本同步） | [agentops-devops-lab-showcase](https://github.com/Zeeekrom/agentops-devops-lab-showcase/blob/main/README.zh-CN.md) |
 | **T6** | 智能体性能工程 | 智能体跑通以后怎么调优，又怎么证明它真的变好了？ | 首轮已跑完（12-13）：基线通过率 83%，三项优化都没证明有效；约 97% 的时间花在模型生成上 | 承接 T5 上下文压缩实测 | [agent-performance-showcase](https://github.com/Zeeekrom/agent-performance-showcase/blob/main/README.zh-CN.md)（首轮结果） |
 | **T7** | 个人记忆与情报闭环 | 每天把外部情报和手上的项目对一遍，怎么让我点了头的才落进项目里？ | 在跑（12-13）：每日简报（项目进度 + 情报分诊）；接手 AI 雷达；批准后写回项目刚上线 | P 系列 / T5 执行 | [personal-memory-radar-showcase](https://github.com/Zeeekrom/personal-memory-radar-showcase/blob/main/README.zh-CN.md) |
-| **T8** | 游戏灵感与研发库（Game Research Lab） | 一个人怎么做游戏？拆别人的游戏、试 AI 工具，学到的先用在 T8.1 视觉小说《小红帽：后传》上 | 2026-12-13 立项；研究阶段，还没有可玩原型 | T8.1 | [game-research-lab-showcase](https://github.com/Zeeekrom/game-research-lab-showcase/blob/main/README.zh-CN.md) |
 
 ## 合起来看：往 AI Engineer 走
 
@@ -95,6 +94,6 @@ T4 还给两个没有 P 编号的已完成作品做过影片：[Little Red: Sequ
 
 有问题，或者想约个通话现场看：[领英私信我](https://www.linkedin.com/in/evan-h-165976301/)，或发邮件到 [yuxianghuang2026@gmail.com](mailto:yuxianghuang2026@gmail.com)。
 
-还在做，最后更新于 2026 年 12 月 13 日。这些是个人的独立研究，和任何厂商没有关系，也没有得到它们的认可。每个项目的仓库各有自己的许可和条款。
+还在做，最后更新于 2026 年 12 月 16 日。这些是个人的独立研究，和任何厂商没有关系，也没有得到它们的认可。每个项目的仓库各有自己的许可和条款。
 
 © 2026 T0 Technology Lab，保留所有权利，见 [LICENSE](LICENSE)。未经书面许可，本仓库的内容不得复制、转载或改编，不得抓取、批量下载，也不得用来训练或评测 AI 模型。欢迎分享链接。条款由 AI 协助起草，未经律师审阅。

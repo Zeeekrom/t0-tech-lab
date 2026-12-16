@@ -10,7 +10,7 @@ AI tools are now part of everyday work, but to most people who use them they are
 
 This series is where that work is done. Each study takes one technology and tries to understand it well enough to say, with evidence, what it can and cannot do. What is learned then goes into real projects.
 
-The numbers: **T** (technology) studies run from **T1 to T8** (with specialised sub-labs **T1.1–T1.5** incubated under T1), and **T0** is this front page. **P** (project) numbers are my product projects; their front page is **P0**, [p0-projects](https://github.com/Zeeekrom/p0-projects). **C** (thinking & radar) studies live in **C0**, [c0-beyond-code](https://github.com/Zeeekrom/c0-beyond-code). See also [evanh.dev](https://evanh.dev). Where a study has been used in a product, both numbers are given.
+The numbers: **T** (technology) studies run from **T1 to T7** (with specialised sub-labs **T1.1–T1.5** incubated under T1 and **T2.1** under T2), and **T0** is this front page. **P** (project) numbers are my product projects; their front page is **P0**, [p0-projects](https://github.com/Zeeekrom/p0-projects). **C** (thinking & radar) studies live in **C0**, [c0-beyond-code](https://github.com/Zeeekrom/c0-beyond-code). See also [evanh.dev](https://evanh.dev). Where a study has been used in a product, both numbers are given. (Note: the former **T8 / T8.1** Game Research Lab moved into the P series as **P12 / P12.1** on 16 December 2026.)
 
 ## The studies
 
@@ -29,7 +29,6 @@ The numbers: **T** (technology) studies run from **T1 to T8** (with specialised 
 | **T5** | AgentOps & DevOps Engineering Lab | Getting an AI agent to work once is easy. What does it take to run many of them every day? | In progress (108 tests + Context Graph v1) | P9 (plus P1/P5 workspace sync) | [agentops-devops-lab-showcase](https://github.com/Zeeekrom/agentops-devops-lab-showcase) |
 | **T6** | Agent Performance Engineering | Once an agent works, how do you tune it, and how do you prove it got better? | Round 1 done (13 Dec): baseline 83%; none of 3 tuning changes proved a gain; ~97% of time is model generation | Follows up T5 context cuts | [agent-performance-showcase](https://github.com/Zeeekrom/agent-performance-showcase) (Round 1 results) |
 | **T7** | Personal Memory & Intelligence Loop | Every day, match external intelligence against my projects; how do only the things I approve end up in them? | Running (13 Dec): daily brief (project progress + intelligence triage); AI radar taken over; approve-then-write-back just live | P-series / T5 for execution | [personal-memory-radar-showcase](https://github.com/Zeeekrom/personal-memory-radar-showcase) |
-| **T8** | Game Research Lab | How can one person make a game? Take games apart and try AI tools; what is learned goes first into T8.1, the visual novel *Little Red: Sequel* | Launched 2026-12-13; research stage, no playable prototype yet | T8.1 | [game-research-lab-showcase](https://github.com/Zeeekrom/game-research-lab-showcase) |
 
 ## Together: towards AI engineering
 
@@ -95,6 +94,6 @@ T4 also made films for two finished projects without a P number: [Little Red: Se
 
 Questions, or a live tour on a call: [message me on LinkedIn](https://www.linkedin.com/in/evan-h-165976301/) or email [yuxianghuang2026@gmail.com](mailto:yuxianghuang2026@gmail.com).
 
-In active development; last updated 13 December 2026. These are independent personal studies, not affiliated with or endorsed by any vendor. Each study's repository has its own licence and terms.
+In active development; last updated 16 December 2026. These are independent personal studies, not affiliated with or endorsed by any vendor. Each study's repository has its own licence and terms.
 
 © 2026 T0 Technology Lab. All rights reserved; see [LICENSE](LICENSE). Without written permission, nothing in this repository may be copied, republished or adapted. It may not be scraped, bulk-downloaded or used to train or evaluate AI models. Sharing links is welcome. The terms were drafted with AI assistance and have not been reviewed by a lawyer.
