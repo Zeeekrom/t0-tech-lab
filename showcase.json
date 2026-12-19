@@ -193,8 +193,8 @@
       "zhTitle": "AgentOps 与 DevOps 实验室",
       "line": "Getting one agent to work is easy. What does it take to run many, every day?",
       "zhLine": "让一个智能体跑通很容易。要让很多个天天跑，还差什么？",
-      "applied": "Three reviewed jobs on P9, fast-forward sync with drift guard (108 unit tests), read-only v1 Context Graph (-33% exploration calls & 9/9 historical task fidelity), and 3 weekly patrol rounds (19/20).",
-      "zhApplied": "在 P9 完成三件活，接通副本快进同步与漂移核对（108 条单测），上线只读上下文图谱 v1（本地探索降 33%、9/9 历史任务还原），连续 3 轮每周巡检 19/20 通过。",
+      "applied": "Three reviewed jobs on P9 and three weekly patrols (19 of 20 checks passed each time). Latest lesson: a broken check is not a verdict. With one reviewer down, all 30 candidate jobs came back risky; once it was fixed, 19 were cleared.",
+      "zhApplied": "在 P9 完成三件活，每周巡检连续三轮 20 条过 19 条。最近的发现：检查自己坏了，不能算成检查的结论。一家模型启动不了，30 条候选全被标成“有风险”；修好后 19 条放行。",
       "projects": [
         "payment-agent-lab"
       ],
@@ -235,8 +235,8 @@
       "zhTitle": "个人记忆与情报闭环",
       "line": "Every day, match external intelligence against my projects; how do only the things I approve end up in them?",
       "zhLine": "每天把外部情报和手上的项目对一遍，怎么让我点了头的才落进项目里？",
-      "applied": "Daily brief running (project progress across 20+ projects + intelligence triage with numbered to-dos); AI radar maintained since 13 Dec; reply-to-approve write-back into project status files just live; 351-document local index under privacy rules.",
-      "zhApplied": "每日简报在跑（二十多个项目的进度 + 带编号待办的情报分诊）；12-13 起维护 AI 雷达；回复批准后写回项目状态文件刚上线；351 份本地资料索引，按隐私原则重建。",
+      "applied": "A daily brief on 20+ projects turns the day's news into numbered to-dos, and what I approve is written back. Triage now reads a card for each project: on the same day's news, matched projects went from 7 to 14 (a one-day trial).",
+      "zhApplied": "每日简报看二十多个项目，把当天新闻分诊成带编号的待办，批准了就写回项目。现在分诊会对照每个项目的“项目卡”：同一天的新闻，对上的项目从 7 个变成 14 个（只试了一天）。",
       "projects": [],
       "stage": "Running",
       "zhStage": "在跑",
