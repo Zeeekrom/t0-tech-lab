@@ -10,7 +10,7 @@ AI tools are now part of everyday work, but to most people who use them they are
 
 This series is where that work is done. Each study takes one technology and tries to understand it well enough to say, with evidence, what it can and cannot do. What is learned then goes into real projects.
 
-The numbers: **T** (technology) studies run from **T1 to T7** (with specialised sub-labs **T1.1–T1.5** incubated under T1 and **T2.1** under T2), and **T0** is this front page. **P** (project) numbers are my product projects; their front page is **P0**, [p0-projects](https://github.com/Zeeekrom/p0-projects). **C** (thinking & radar) studies live in **C0**, [c0-beyond-code](https://github.com/Zeeekrom/c0-beyond-code). See also [evanh.dev](https://evanh.dev). Where a study has been used in a product, both numbers are given. (Note: the former **T8 / T8.1** Game Research Lab moved into the P series as **P12 / P12.1** on 16 December 2026.)
+The numbers: **T** (technology) studies run from **T1 to T7** (with specialised sub-labs **T1.1–T1.5** incubated under T1 and **T2.1** under T2), and **T0** is this front page. **P** (project) numbers are my product projects; their front page is **P0**, [p0-projects](https://github.com/Zeeekrom/p0-projects). **C** (thinking & radar) studies live in **C0**, [c0-beyond-code](https://github.com/Zeeekrom/c0-beyond-code). See also [evanh.dev](https://evanh.dev). Where a study has been used in a product, both numbers are given.
 
 ## The studies
 

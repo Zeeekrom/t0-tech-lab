@@ -10,7 +10,7 @@ AI 工具已经进了日常工作，但对多数用它的人来说是黑箱：�
 
 这个系列专门做这件事。每一项只研究一种技术，弄懂到能拿证据说清它能做什么、不能做什么，再把学到的用进真实项目。
 
-编号：**T**（technology，技术）从 **T1 到 T7**（其中 T1 下设 **T1.1–T1.5** 五个专项、T2 下设 **T2.1**），**T0** 就是这个总入口。**P**（project，项目）是我的产品项目，总入口是 **P0** [p0-projects](https://github.com/Zeeekrom/p0-projects/blob/main/README.zh-CN.md)。**C**（思维与雷达）在 **C0** [c0-beyond-code](https://github.com/Zeeekrom/c0-beyond-code/blob/main/README.zh-CN.md)，也可以看 [evanh.dev](https://evanh.dev/zh/)。某一项用进了哪个产品，两个编号都写出来。（注：原 **T8 / T8.1** 游戏灵感与研发库已于 2026 年 12 月 16 日整体迁入 P 系列，编为 **P12 / P12.1**。）
+编号：**T**（technology，技术）从 **T1 到 T7**（其中 T1 下设 **T1.1–T1.5** 五个专项、T2 下设 **T2.1**），**T0** 就是这个总入口。**P**（project，项目）是我的产品项目，总入口是 **P0** [p0-projects](https://github.com/Zeeekrom/p0-projects/blob/main/README.zh-CN.md)。**C**（思维与雷达）在 **C0** [c0-beyond-code](https://github.com/Zeeekrom/c0-beyond-code/blob/main/README.zh-CN.md)，也可以看 [evanh.dev](https://evanh.dev/zh/)。某一项用进了哪个产品，两个编号都写出来。
 
 ## 现在有哪些
 
