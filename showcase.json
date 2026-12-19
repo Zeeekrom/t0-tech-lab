@@ -176,8 +176,8 @@
         "tasmania-student-notes",
         "payment-agent-lab"
       ],
-      "stage": "In progress",
-      "zhStage": "在做",
+      "stage": "Paused",
+      "zhStage": "暂停",
       "repo": {
         "link": "https://github.com/Zeeekrom/ai-video-showcase",
         "alt": "Frames from four of the films",
