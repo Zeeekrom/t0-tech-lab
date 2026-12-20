@@ -25,7 +25,7 @@ AI 工具已经进了日常工作，但对多数用它的人来说是黑箱：�
 | **T2** | 自己搭一个编程智能体 | Claude Code、Codex、OpenCode、Pi、Hermes Agent 这类工具，底下是怎么做出来的？ | 在做（完成 5 代理机制拆解与模块 01 验证） | 模块 01 已通过 5/5 单测与 A/B 探针（待实测） | [coding-agents-showcase](https://github.com/Zeeekrom/coding-agents-showcase/blob/main/README.zh-CN.md) |
 | **T2.1** | 智能体功能演化日志（Agent Feature Evolution） | 编程智能体的一个能力，在各家工具里怎么一版一版变完善？每一步附官方出处 | 2026-12-11 立项；方案写好，还没开始收集 | T2 | [agent-feature-evolution-showcase](https://github.com/Zeeekrom/agent-feature-evolution-showcase/blob/main/README.zh-CN.md) |
 | **T3** | AI 验证与评估工具 | 怎么帮非技术人验货 AI/外包产品？ | 在做（P9 基线 + 主线 ① 验货原型已跑通） | P9（`104/107 → 107/107`；`delivery_audit` 103 项全过） | [ai-verification-evaluation-showcase](https://github.com/Zeeekrom/ai-verification-evaluation-showcase/blob/main/README.zh-CN.md) |
-| **T4** | AI Video Lab | 编程智能体做视频能做到哪一步，延伸到 UI/UX 与交互设计时效率与可能性如何？ | 暂停（已做完九件作品，UI/UX 探索先停着） | P1、P3、P5、P6、P9 | [ai-video-showcase](https://github.com/Zeeekrom/ai-video-showcase/blob/main/README.zh-CN.md) |
+| **T4** | AI Video Lab | 编程智能体做视频能做到哪一步，延伸到 UI/UX 与交互设计时效率与可能性如何？ | 在做（已做完九件作品） | P1、P3、P5、P6、P9 | [ai-video-showcase](https://github.com/Zeeekrom/ai-video-showcase/blob/main/README.zh-CN.md) |
 | **T5** | AgentOps & DevOps Engineering Lab | 让一个 AI 智能体跑通一次很容易。要让很多个天天跑，怎么测试、审查、监控，出错怎么撤回？ | 在做（108 条单测 + 图谱 v1） | P9（已接 P1/P5 副本同步） | [agentops-devops-lab-showcase](https://github.com/Zeeekrom/agentops-devops-lab-showcase/blob/main/README.zh-CN.md) |
 | **T6** | 智能体性能工程 | 智能体跑通以后怎么调优，又怎么证明它真的变好了？ | 首轮已跑完（12-13）：基线通过率 83%，三项优化都没证明有效；约 97% 的时间花在模型生成上 | 承接 T5 上下文压缩实测 | [agent-performance-showcase](https://github.com/Zeeekrom/agent-performance-showcase/blob/main/README.zh-CN.md)（首轮结果） |
 | **T7** | 个人记忆与情报闭环 | 每天把外部情报和手上的项目对一遍，怎么让我点了头的才落进项目里？ | 在跑（12-13）：每日简报（项目进度 + 情报分诊）；接手 AI 雷达；批准后写回项目刚上线 | P 系列 / T5 执行 | [personal-memory-radar-showcase](https://github.com/Zeeekrom/personal-memory-radar-showcase/blob/main/README.zh-CN.md) |
@@ -41,7 +41,7 @@ AI 工具已经进了日常工作，但对多数用它的人来说是黑箱：�
 | 安全、反画像与评测 | **T1.1**（首轮沙盒对照）· **T3**（P9 + 验货原型已跑通） |
 | 上线运维：CI/CD、容器、监控、副本同步、回滚 | **T5**（在做） |
 | 调优：提示词、上下文、检索、缓存、路由、要不要微调 | **T6**（首轮：暂无被证明有效的优化，瓶颈定位在模型生成） |
-| 产品视频表达、UI/UX 与交互设计探索 | **T4**（暂停） |
+| 产品视频表达、UI/UX 与交互设计探索 | **T4**（在做） |
 | 全栈和产品：前后端、数据库、认证 | **P 系列**，见 [P0](https://github.com/Zeeekrom/p0-projects/blob/main/README.zh-CN.md) |
 
 ## 立项预告与早期验证项目
