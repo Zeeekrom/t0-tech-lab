@@ -9,7 +9,7 @@
       "zhTitle": "AI 小实验室",
       "line": "Take something good that others built and reproduce it small: why does it work, and what is worth reusing?",
       "zhLine": "别人做出来的好东西，缩小了自己复现一遍，它为什么好，哪些能拿来用？",
-      "applied": "Entry 01 published (clean-room Byte-level BPE + EN/ZH benchmark, 7 tests passing, $0 CPU: 30.3% unregexed merge pollution, 29.5% o200k_base ZH token savings, 5.9%–62.9% naive truncation corruption, informing P3/P6/P9) alongside five incubated tracks (T1.1–T1.5).",
+      "applied": "Entry 01 published (clean-room Byte-level BPE + EN/ZH benchmark, $0 CPU: 30.3% unregexed merge pollution, 29.5% o200k_base ZH token savings, 5.9%–62.9% naive truncation corruption, informing P3/P6/P9) alongside five tracks (T1.1–T1.5).",
       "zhApplied": "已发布第 1 个条目（干净室复现 Byte-level BPE 与中英双语实测，7 项单测全过、$0 纯 CPU：实证无正则 30.3% 污染、o200k_base 省 29.5% 中文 token、暴力切片 5.9%–62.9% UTF-8 乱码，供 P3/P6/P9 参考），并孵化出 T1.1–T1.5 五个专项。",
       "projects": [],
       "stage": "Entry 01 published",
@@ -167,8 +167,8 @@
       "zhTitle": "AI 视频实验室",
       "line": "When can a coding agent make a film a person signs off, and how far can AI extend into UI/UX and interaction design efficiency?",
       "zhLine": "编程智能体做视频能做到哪一步，延伸到 UI/UX 与交互设计时效率与可能性如何？",
-      "applied": "Six project films (P1, P3, P5, P9, plus two earlier works) and three P6 weekly briefs, a video-to-notes probe, and an expanded UI/UX & interaction design track.",
-      "zhApplied": "P1、P3、P5、P9 及两部早期作品的影片，P6 三期每周简报，视频转资料原型，以及新增 UI/UX 与交互设计探索方向。",
+      "applied": "Six project films (P1, P3, P5, P9, plus two earlier works), three P6 weekly briefs and a 37-second introduction to me; also a video-to-notes probe and a UI/UX and interaction design track.",
+      "zhApplied": "P1、P3、P5、P9 及两部早期作品的影片，P6 三期每周简报，一支 37 秒自我介绍片；另有视频转资料原型，以及新增 UI/UX 与交互设计探索方向。",
       "projects": [
         "rivulet-localops",
         "lifeops-atlas",
@@ -182,8 +182,8 @@
         "link": "https://github.com/Zeeekrom/ai-video-showcase",
         "alt": "Frames from four of the films",
         "zhAlt": "四支影片的画面",
-        "line": "Forty open tools surveyed, nine pieces made, a video-to-notes probe, and expanding into UI/UX & interaction design efficiency.",
-        "zhLine": "调研四十个开放工具，做完九件作品，探索视频转笔记并延伸研究 UI/UX 与交互体验设计。"
+        "line": "Forty open tools surveyed, ten pieces published, a video-to-notes probe, and expanding into UI/UX & interaction design efficiency.",
+        "zhLine": "调研四十个开放工具，发布十件作品，探索视频转笔记并延伸研究 UI/UX 与交互体验设计。"
       }
     },
     {
@@ -193,8 +193,8 @@
       "zhTitle": "AgentOps 与 DevOps 实验室",
       "line": "Getting one agent to work is easy. What does it take to run many, every day?",
       "zhLine": "让一个智能体跑通很容易。要让很多个天天跑，还差什么？",
-      "applied": "Three reviewed jobs on P9 and three weekly patrols (19 of 20 checks passed each time). Latest lesson: a broken check is not a verdict. With one reviewer down, all 30 candidate jobs came back risky; once it was fixed, 19 were cleared.",
-      "zhApplied": "在 P9 完成三件活，每周巡检连续三轮 20 条过 19 条。最近的发现：检查自己坏了，不能算成检查的结论。一家模型启动不了，30 条候选全被标成“有风险”；修好后 19 条放行。",
+      "applied": "Three reviewed jobs on P9, three weekly patrols. A stuck or rejected job shows why and can be handed back, dropped or moved to a chat. A broken check is not a verdict: with one reviewer down, all 30 candidates came back risky; once fixed, 19 were cleared.",
+      "zhApplied": "在 P9 完成三件活，每周巡检跑了三轮。活卡住或没过审查时，看得到原因，能交回、放弃，或转到对话接着做。最近的发现：检查自己坏了，不能算成检查的结论。一家模型启动不了，30 条候选全被标成“有风险”；修好后 19 条放行。",
       "projects": [
         "payment-agent-lab"
       ],
@@ -204,8 +204,8 @@
         "link": "https://github.com/Zeeekrom/agentops-devops-lab-showcase",
         "alt": "Nine pipeline stages: four working, four in part, one planned",
         "zhAlt": "流水线的九段：四段能用，四段做了一部分，一段还没开始",
-        "line": "Nine-stage AgentOps pipeline: 108 unit tests, v1 context graph A/B test (-33% local calls) and 3 weekly patrols.",
-        "zhLine": "九段式 AgentOps 流水线：108 条单测、上下文图谱 v1 实测（本地探索降 33%）与 3 轮巡检。"
+        "line": "Nine-stage AgentOps pipeline: 258 automated tests, v1 context graph A/B test (-33% local calls) and 3 weekly patrols.",
+        "zhLine": "九段式 AgentOps 流水线：258 条自动测试、上下文图谱 v1 实测（本地探索降 33%）与 3 轮巡检。"
       }
     },
     {
