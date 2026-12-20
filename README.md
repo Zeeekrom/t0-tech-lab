@@ -50,7 +50,7 @@ Several studies are at the planning or early-validation stage; this is the probl
 
 ### T1 · AI Mini Lab (and T1.1–T1.5 tracks)
 New papers, repositories and techniques appear every week. Saving them is easy; understanding one takes doing it. **T1** picks one item at a time and shrinks it to a few days' reproduction — Entry 01 is now complete (clean-room `BasicByteBPE` / `RegexByteBPE` reproduction and EN/ZH benchmark with `7` passing tests: `o200k_base` cuts Chinese tokens by `29.5%` vs `cl100k_base`, while naive `ids[:k]` slicing yields `5.9%–62.9%` UTF-8 `U+FFFD` corruption). Five focused tracks also spun out from T1 into dedicated private labs:
-- **T1.1 · AI Code Security Lab:** stops AI coding agents from producing overly uniform code styles and project architectures that invite scaled exploits, paired explicitly with `AntiProfiling` defenses. Round 1 sandbox runs cut mean AST similarity by `54.1%` and static CWE / Anti-Profiling exposures by `75.0%`, while prompts alone still leaked ~33% of flaws and cross-ecosystem package errors.
+- **T1.1 · AI Code Security Lab:** stops AI coding agents from producing overly uniform code styles and project architectures that invite scaled exploits, paired explicitly with `AntiProfiling` defenses. Round 1 sandbox runs cut mean AST similarity by `54.1%` and rule alerts / Anti-Profiling exposures by `75.0%`, yet with prompts alone at least `15/27` samples (`55.6%`) still had a flaw (corrected on 20 December 2026; it said ~33%), along with cross-ecosystem package errors.
 - **T1.2 · P-Teardown:** dissects real multi-language modules (Python, TypeScript, C#, C++) by language traits, compile-time vs runtime boundaries, AI shortcuts and fallback branches rather than rote syntax study (local indexing & Q&A verified on P1 and P9).
 - **T1.3 · AR Glasses AI Reverse:** DIY exploration on personally owned everyday AR glasses to map Bluetooth protocols and add custom features/displays while keeping the hardware intact (broadcast & GATT layer verified; custom text display next).
 - **T1.4 · Local Model Deployment:** practical evaluation on an 8 GB VRAM / 32 GB RAM laptop against cloud APIs to answer whether local LLMs bring real daily productivity gains or mostly hardware flexing.
@@ -94,6 +94,6 @@ T4 also made films for two finished projects without a P number: [Little Red: Se
 
 Questions, or a live tour on a call: [message me on LinkedIn](https://www.linkedin.com/in/evan-h-165976301/) or email [yuxianghuang2026@gmail.com](mailto:yuxianghuang2026@gmail.com).
 
-In active development; last updated 16 December 2026. These are independent personal studies, not affiliated with or endorsed by any vendor. Each study's repository has its own licence and terms.
+In active development; last updated 20 December 2026. These are independent personal studies, not affiliated with or endorsed by any vendor. Each study's repository has its own licence and terms.
 
 © 2026 T0 Technology Lab. All rights reserved; see [LICENSE](LICENSE). Without written permission, nothing in this repository may be copied, republished or adapted. It may not be scraped, bulk-downloaded or used to train or evaluate AI models. Sharing links is welcome. The terms were drafted with AI assistance and have not been reviewed by a lawyer.
