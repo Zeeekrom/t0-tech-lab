@@ -70,19 +70,19 @@
       "code": "T1.3",
       "title": "AR Glasses AI Reverse",
       "zhTitle": "AR 眼镜 AI 逆向",
-      "line": "How can mapping personal AR glasses Bluetooth protocols let me DIY new features and custom apps?",
-      "zhLine": "如何摸清日常 AR 眼镜的蓝牙协议，自己 DIY 新功能与自定义扩展？",
-      "applied": "BLE advertising scan and GATT enumeration verified on personal glasses; building custom display/feature client next.",
-      "zhApplied": "已完成个人眼镜 BLE 广播扫描与只读 GATT 枚举，下一步实测自定义文本与新功能客户端。",
+      "line": "Can an app of my own give my everyday AR glasses what the official one lacks, such as an AI answer in the middle of a conversation?",
+      "zhLine": "每天戴的 AR 眼镜，能不能用自己写的 App 加上官方没有的功能，比如对话中间 AI 当场给回答？",
+      "applied": "Tried on the real glasses: a translation 0.6–1.6 s after a sentence ends, an AI answer 1.0–1.6 s after a press. Next, a real person across a table.",
+      "zhApplied": "字幕、翻译和对话中的 AI 回答已在真眼镜上试过：一句话说完 0.6 到 1.6 秒出译文，按一下 1.0 到 1.6 秒出回答；下一步找真人坐对面试。",
       "projects": [],
-      "stage": "Early validation",
-      "zhStage": "早期实测",
+      "stage": "Prototype",
+      "zhStage": "原型",
       "repo": {
         "link": "https://github.com/Zeeekrom/ar-glasses-ai-reverse-showcase",
-        "alt": "Bluetooth protocol mapping on everyday AR glasses for DIY custom features without bricking hardware",
-        "zhAlt": "个人日常 AR 眼镜蓝牙协议逆向与 DIY 新功能探索",
-        "line": "DIYing custom features on personal AR glasses over Bluetooth while keeping the hardware intact.",
-        "zhLine": "折腾个人日常 AR 眼镜的蓝牙通信协议，在保住设备的前提下自己 DIY 新功能。"
+        "alt": "A phone app of my own for everyday AR glasses: captions, translation and AI answers in a conversation",
+        "zhAlt": "给每天戴的 AR 眼镜自己写的手机 App：字幕、翻译和对话中的 AI 回答",
+        "line": "My own phone app for everyday AR glasses: captions, translation and AI answers in a conversation, with the glasses kept intact.",
+        "zhLine": "给每天戴的 AR 眼镜自己写手机 App：字幕、翻译、对话中 AI 当场回答，不刷机、不拆机。"
       }
     },
     {
@@ -112,11 +112,18 @@
       "zhTitle": "AI 基础设施研究",
       "line": "Studies the infrastructure layer underneath agents.",
       "zhLine": "研究智能体底下那一层基础设施。",
-      "applied": "Launched on 2026-12-11; not started yet, no showcase repository yet.",
-      "zhApplied": "2026-12-11 立项，还没开工，暂无展示仓库。",
+      "applied": "Launched on 2026-12-11. So far, a first five-layer map of what agents run on; the first round of research has not started and there are no findings yet.",
+      "zhApplied": "2026-12-11 立项。目前只有一张五层的分类图，第一轮研究还没开始，也还没有结论。",
       "projects": [],
       "stage": "Not started",
-      "zhStage": "已立项，未开工"
+      "zhStage": "已立项，未开工",
+      "repo": {
+        "link": "https://github.com/Zeeekrom/ai-infrastructure-research-showcase",
+        "alt": "The layer underneath AI agents, split into five: compute, memory, tools, orchestration and observability",
+        "zhAlt": "AI 智能体底下那一层，暂分成五层：算力、记忆、工具、编排、观测",
+        "line": "A first five-layer map of the infrastructure AI agents run on; no findings yet.",
+        "zhLine": "AI 智能体底下的基础设施，先分成五层来看；还没有结论。"
+      }
     },
     {
       "id": "coding-assistants",
