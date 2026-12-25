@@ -68,21 +68,21 @@
     {
       "id": "ar-glasses-ai-reverse",
       "code": "T1.3",
-      "title": "AR Glasses AI Reverse",
-      "zhTitle": "AR 眼镜 AI 逆向",
-      "line": "Can an app of my own give my everyday AR glasses what the official one lacks, such as an AI answer in the middle of a conversation?",
-      "zhLine": "每天戴的 AR 眼镜，能不能用自己写的 App 加上官方没有的功能，比如对话中间 AI 当场给回答？",
-      "applied": "Tried on the real glasses: a translation 0.6–1.6 s after a sentence ends, an AI answer 1.0–1.6 s after a press. Next, a real person across a table.",
-      "zhApplied": "字幕、翻译和对话中的 AI 回答已在真眼镜上试过：一句话说完 0.6 到 1.6 秒出译文，按一下 1.0 到 1.6 秒出回答；下一步找真人坐对面试。",
+      "title": "Hardware AI Reverse",
+      "zhTitle": "硬件 AI 逆向",
+      "line": "Can one app of my own give my everyday AR glasses, earphones and smart band what their official apps lack, such as an AI answer in the middle of a conversation?",
+      "zhLine": "每天用的 AR 眼镜、耳机和智能手环，能不能用一个自己写的 App 加上官方没有的功能，比如对话中间 AI 当场给回答？",
+      "applied": "Real glasses: a translation 0.6–1.6 s after a sentence ends, an AI answer 1.0–1.6 s after a press. Real earphones: an answer about 2 s after two taps. Next, the band.",
+      "zhApplied": "真眼镜：一句话说完 0.6 到 1.6 秒出译文，按一下 1.0 到 1.6 秒出回答；真耳机：敲两下约 2 秒听到回答。下一步在真手环上试。",
       "projects": [],
       "stage": "Prototype",
       "zhStage": "原型",
       "repo": {
         "link": "https://github.com/Zeeekrom/ar-glasses-ai-reverse-showcase",
-        "alt": "A phone app of my own for everyday AR glasses: captions, translation and AI answers in a conversation",
-        "zhAlt": "给每天戴的 AR 眼镜自己写的手机 App：字幕、翻译和对话中的 AI 回答",
-        "line": "My own phone app for everyday AR glasses: captions, translation and AI answers in a conversation, with the glasses kept intact.",
-        "zhLine": "给每天戴的 AR 眼镜自己写手机 App：字幕、翻译、对话中 AI 当场回答，不刷机、不拆机。"
+        "alt": "One phone app of my own for AR glasses, earphones and a smart band: captions, translation and AI answers",
+        "zhAlt": "一个自己写的手机 App，管 AR 眼镜、耳机和智能手环：字幕、翻译和 AI 回答",
+        "line": "My own phone app for AR glasses, earphones and, in progress, a smart band: captions, translation and AI answers, with the devices kept intact.",
+        "zhLine": "自己写的手机 App，管 AR 眼镜、耳机，手环在做：字幕、翻译、AI 当场回答，不刷机、不拆机。"
       }
     },
     {

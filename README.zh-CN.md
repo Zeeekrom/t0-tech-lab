@@ -19,7 +19,7 @@ AI 工具已经进了日常工作，但对多数用它的人来说是黑箱：�
 | **T1** | AI 小实验室（AI Mini Lab） | 别人做出来的好东西，缩小了自己复现一遍，它为什么好，哪些能拿来用？ | 在做（已发第 1 条，并分出 5 个专项） | P3、P6、P9（第 1 条实测参考）+ 孵化 T1.1–T1.5 | [ai-mini-lab](https://github.com/Zeeekrom/ai-mini-lab/blob/main/README.zh-CN.md) |
 | **T1.1** | AI 代码安全指纹与脆弱性 Lab | 如何防止 AI 生成代码风格与架构趋同被大规模利用，以及怎么防人物画像拼图（`AntiProfiling`）？ | 进行中（完成首轮沙盒对照） | 计划回流 P1/P7/P9 与 T3 | [ai-code-security-showcase](https://github.com/Zeeekrom/ai-code-security-showcase/blob/main/README.zh-CN.md)（首轮实测） |
 | **T1.2** | P-Teardown（跨语言系统反拆） | 不靠死背语法，如何基于语言特性、运行时边界与 AI 惯性坑拆解多语言工程积木？ | 早期实测（已跑通 P1/P9 本地索引） | 计划回流 P1/P9/P5 与 C1 | [p-teardown-showcase](https://github.com/Zeeekrom/p-teardown-showcase/blob/main/README.zh-CN.md)（草稿） |
-| **T1.3** | AR 眼镜 AI 逆向 | 每天戴的 AR 眼镜，能不能用自己写的 App 加上官方没有的功能，比如对话中间 AI 当场给回答？ | 原型：字幕、翻译和对话中的 AI 回答已在真眼镜上试过；下一步找真人试 | — | [ar-glasses-ai-reverse-showcase](https://github.com/Zeeekrom/ar-glasses-ai-reverse-showcase/blob/main/README.zh-CN.md) |
+| **T1.3** | 硬件 AI 逆向 | 每天用的 AR 眼镜、耳机和智能手环，能不能用一个自己写的 App 加上官方没有的功能，比如对话中间 AI 当场给回答？ | 原型：字幕、翻译和 AI 回答在真眼镜上试过，翻译和 AI 回答用真耳机试过；手环写好了，还没上真机试 | — | [ar-glasses-ai-reverse-showcase](https://github.com/Zeeekrom/ar-glasses-ai-reverse-showcase/blob/main/README.zh-CN.md) |
 | **T1.4** | 本地模型部署 | 在 8 GB 显存 + 32 GB 内存消费级笔记本上部署本地模型，对实际生产生活到底有没有真帮助，还是只是折腾？ | 硬件摸底与候选基线完成 | 服务 T1.1、T1.2 | [local-model-deployment-showcase](https://github.com/Zeeekrom/local-model-deployment-showcase/blob/main/README.zh-CN.md)（草稿） |
 | **T1.5** | AI 基础设施研究（AI Infrastructure Research） | 研究智能体底下那一层基础设施 | 2026-12-11 立项，还没开工 | — | [ai-infrastructure-research-showcase](https://github.com/Zeeekrom/ai-infrastructure-research-showcase/blob/main/README.zh-CN.md) |
 | **T2** | 自己搭一个编程智能体 | Claude Code、Codex、OpenCode、Pi、Hermes Agent 这类工具，底下是怎么做出来的？ | 在做（完成 5 代理机制拆解与模块 01 验证） | 模块 01 已通过 5/5 单测与 A/B 探针（待实测） | [coding-agents-showcase](https://github.com/Zeeekrom/coding-agents-showcase/blob/main/README.zh-CN.md) |
@@ -52,7 +52,7 @@ AI 工具已经进了日常工作，但对多数用它的人来说是黑箱：�
 每周都有新论文、新仓库、新玩法，收藏很容易，弄懂要自己做。**T1** 每次挑一个缩到几天内复现——已发布条目 01（干净室复现 `BasicByteBPE` / `RegexByteBPE` 并完成中英 Token 开销实测，`7` 项单测全过：实证 `o200k_base` 比 `cl100k_base` 省 `29.5%` 中文 token、暴力 `ids[:k]` 切片带来 `5.9%–62.9%` UTF-8 乱码率）；同时从中孵化出五个独立推进的专项：
 - **T1.1 · AI 代码安全指纹与脆弱性 Lab**：研究如何防止 AI 编程智能体生成趋同的代码风格与项目架构被批量利用，并显式并入 `AntiProfiling`（反人物画像）。已完成首轮沙盒对照：AST 相似度降 `54.1%`、规则告警与反画像暴露均降 `75.0%`，但仅靠提示词，仍有至少 `15/27` 份样本（`55.6%`）带漏洞（2026 年 12 月 20 日更正，原来写的是约 33%），还有跨生态依赖混入。
 - **T1.2 · P-Teardown**：不靠死背语法，基于多门编程语言特性、运行时边界与 AI 惯性坑，把真实多语言系统拆解成可独立验收的积木卡片（已在 P1、P9 本地跑通索引与问答）。
-- **T1.3 · AR 眼镜 AI 逆向**：给自己每天戴的 AR 眼镜写一个手机 App，不刷固件、不拆机。别人说话时镜片上出字幕和译文，对方问了问题，AI 当场给一句能照着说的回答（原型，12 月 24 日在真眼镜上试过；下一步找真人坐对面试）。
+- **T1.3 · 硬件 AI 逆向**：自己写一个手机 App，管好几样每天用的设备，不刷固件、不拆机。AR 眼镜：别人说话时镜片上出字幕和译文，对方问了问题，AI 当场给一句能照着说的回答。耳机：不戴眼镜也能用，译文和回答念给我听。智能手环在做（原型：眼镜和耳机 12 月 23 日到 25 日在真机上试过，手环还没有）。
 - **T1.4 · 本地模型部署**：在 8 GB 显存 + 32 GB 内存消费级笔记本上，用日常真实任务对比云端 API，检验本地模型对实际生产生活到底有没有真帮助，还是只是硬件折腾。
 - **T1.5 · AI 基础设施研究（AI Infrastructure Research）**：研究智能体底下那一层基础设施；2026-12-11 立项，还没开工；展示仓库：[ai-infrastructure-research-showcase](https://github.com/Zeeekrom/ai-infrastructure-research-showcase/blob/main/README.zh-CN.md)。
 
